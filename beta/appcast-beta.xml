@@ -3,6 +3,42 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.14-beta.1</title>
+            <pubDate>Tue, 01 Dec 2026 08:11:37 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.14-beta.1</link>
+            <sparkle:version>219</sparkle:version>
+            <sparkle:shortVersionString>0.20.14-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.14-beta.1（Build 219）
+
+本次更新工作记忆日报，并包含此前体验版的统一模型设置和工作记忆处理优化。
+
+## 更清晰的工作日报
+
+- 日报以重点速览、分类事项、进展和下一步呈现工作内容；原文依据可展开查看。
+- 增加主题分布、沟通对象与主题关系图，帮助浏览已识别的内容。图表依据报告中可核对的记录生成，不代表实际沟通人数或工作时长。
+- 支持打开本地 HTML 图表日报，保留来源、缺失文字和生成时的提示词信息。
+
+## 日报提示词与自动生成
+
+- 新增日报写作偏好编辑与样例测试，可预览效果；固定的事实与引用规则仍然生效。
+- 自动日报可选择每天一次或每 12 小时，界面显示触发时间与覆盖范围；保存成功后可选择通过系统通知提醒。
+- 自动生成需要应用运行；电脑休眠时等待唤醒后处理。系统通知需要单独开启并授权。
+
+## 已包含的体验版功能
+
+- 分别设置语音识别模型和 AI 使用模型；选择线上 AI 前会说明文字发送范围。
+- 工作记忆与其他 AI 功能使用设置的 Ollama 地址，减少因等待本机模型释放而卡住的情况。
+
+## 使用提示
+
+- 日报基于已有转写，AI 可能遗漏或误解信息；涉及人物、事实与决定时请展开来源核对。
+- 选择线上模型时，相关文字会发送到所选服务；音频识别模型设置独立。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.14-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12550916" type="application/octet-stream" sparkle:edSignature="4ftyUYwvkplCyj58LQXdveJuQAlJpM6eM3RbLUzhkKrE9/mVxgj7mmcQg7AGxuuEXl474tevBSST9N88hdD+Cg=="/>
+        </item>
+        <item>
             <title>0.20.13-beta.1</title>
             <pubDate>Sat, 28 Nov 2026 10:08:28 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.13-beta.1</link>
@@ -74,37 +110,6 @@
 - 体验版用于验证新功能，实际识别与整理效果因音频、模型和设备而异。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.12-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12460450" type="application/octet-stream" sparkle:edSignature="S/TKFALyALLsHJ6FBv2Hb2Jf2+8ZravS975Ek40H5T9WCJQCvokyjPTjUBmYjNSCGPuqc7IZZJNPGqso9pZ0AQ=="/>
-        </item>
-        <item>
-            <title>0.20.10-beta.1</title>
-            <pubDate>Fri, 27 Nov 2026 14:17:39 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.10-beta.1</link>
-            <sparkle:version>214</sparkle:version>
-            <sparkle:shortVersionString>0.20.10-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.10-beta.1（Build 214）
-
-本次仅发布体验版，不改变正式版更新渠道。
-
-## 工作记忆
-
-- 单段 AI 整理的状态改为实时反映真实阶段：排队、正在整理、等待本机 AI 释放、等待模型、存储受阻、稍后重试等，不再统一显示“资源空闲后开始”。
-- 片段详情新增“打开 AI 日志”，可直接打开本机 AI 诊断日志并反馈问题。
-- 诊断日志只记录固定事件、任务编号、时间与数值指标（如耗时、重试次数、队列长度），不记录转写原文、提示词、音频或备忘录内容；日志按大小自动轮转。
-- 修正批次成员的状态显示：只有真正生成过单段整理的片段才显示“AI 整理已完成”，仅由批次汇总覆盖时显示“已纳入批次汇总”。
-- 批次结果保存失败时，诊断日志记录失败而不是成功，便于排查。
-
-## 语音输入文字整理
-
-- 保持“AI 整理提示词”页面上的即时测试能力；默认规则仍按说话顺序还原，明确列举时逐条换行，不额外添加总结。
-
-## 使用提示
-
-- 工作记忆本机 AI 整理需要可用的 Ollama 模型；诊断日志用于排查整理流程，不包含你的文字内容。
-- 体验版用于验证新功能，实际识别与整理效果因音频、模型和设备而异。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.10-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12352310" type="application/octet-stream" sparkle:edSignature="f6o2jIv9W4yoETpwJ9Z224YnLP0VF4x3YlOcBPbadiJgBtxc9wqQn/y9XhiVPqlPfpDFOFeOpXqmOPBgH1BqAg=="/>
         </item>
     </channel>
 </rss>
