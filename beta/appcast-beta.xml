@@ -3,6 +3,36 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.16-beta.1</title>
+            <pubDate>Wed, 02 Dec 2026 12:04:53 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.16-beta.1</link>
+            <sparkle:version>221</sparkle:version>
+            <sparkle:shortVersionString>0.20.16-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.16-beta.1（Build 221）
+
+## 语音文字工作台
+
+- 识别确认窗口可切换“整理后”和“识别原文”，分别编辑、复制；重新打开时默认显示整理后文字。
+- 自动收起后，可从悬浮助手的“查看文字”或菜单栏的“最近识别”重新打开。继续说话时，两种文字分别追加。
+- 最近一次文字保留在应用运行期间，并遵循已设置的自动清空时间；开始新的独立录音时清除。
+
+## 工作记忆
+
+- 日报提取未找到事项时，不再把提示语当作逐段整理结果，而是排队执行单段 AI 整理；旧版空结果提示会迁移到待整理状态。
+- 调整文字整理提示词，按说话顺序分段并在需要时列出步骤；批次有多条提取结果时分条显示。
+
+## 模型与窗口
+
+- 线上自定义 AI 模型可设置温度、输出上限及其参数名称，也可选择不发送；工作记忆请求失败时显示 HTTP 状态，便于排查。
+- 点击 Dock 图标时，优先恢复已打开或最小化的应用窗口。
+
+使用提示：线上模型参数的实际支持情况以服务商为准；AI 整理内容请结合识别原文核对。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.16-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12581576" type="application/octet-stream" sparkle:edSignature="2cKkgoqBKSGUJeKr/Ha/i0xCoWkvS3/+PcA+JgD2ffLeasgGQW5Q2t3/mGPbIm4980LWI52k7rJQN5cM+SXgAw=="/>
+        </item>
+        <item>
             <title>0.20.15-beta.1</title>
             <pubDate>Tue, 01 Dec 2026 14:54:32 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.15-beta.1</link>
@@ -58,39 +88,6 @@
 - 选择线上模型时，相关文字会发送到所选服务；音频识别模型设置独立。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.14-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12550916" type="application/octet-stream" sparkle:edSignature="4ftyUYwvkplCyj58LQXdveJuQAlJpM6eM3RbLUzhkKrE9/mVxgj7mmcQg7AGxuuEXl474tevBSST9N88hdD+Cg=="/>
-        </item>
-        <item>
-            <title>0.20.13-beta.1</title>
-            <pubDate>Sat, 28 Nov 2026 10:08:28 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.13-beta.1</link>
-            <sparkle:version>218</sparkle:version>
-            <sparkle:shortVersionString>0.20.13-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.13-beta.1（Build 218）
-
-本次仅发布体验版，不改变正式版更新渠道。上一版（0.20.12）的统一模型与工作记忆日报已包含在本版中。
-
-## 工作记忆不再固定本机
-
-- 工作记忆的整理、问答和日报，改为使用与其它 AI 功能相同的 Ollama 地址：默认仍是本机 `127.0.0.1`；在「语音识别与家庭服务器」里填写家庭服务器地址后，所有文字任务统一走那台。
-- 修改 Ollama 地址会取消在途 AI 请求，并立即生效，不需要重启 App。
-- 「AI 使用模型」设置窗口和自检会显示实际的 Ollama 地址，不再声称工作记忆固定本机。
-
-## 取消等待模型释放
-
-- 不再查询 `/api/ps`、不再等待模型卸载，也不会再出现「等待本机 AI 释放」或要求手动「恢复本机 AI」。
-- 工作记忆仍按顺序一次处理一段，但请求结束就继续下一段；超时或失败按普通失败处理，稍后自动重试。
-- 不再强制模型卸载，连续整理时模型可以留在内存里，后续请求更快。
-- 旧版本保存的等待状态会在加载时自动清除并恢复为可重试。
-
-## 使用提示
-
-- 若 Ollama 本身卡住，单次请求会在超时后标记失败并自动重试，不会拖住整个工作记忆。
-- 选择线上模型时，相关文字会发送到你确认过的服务；使用家庭服务器时文字只发送到该局域网地址。
-- 体验版用于验证新功能，实际识别与整理效果因音频、模型和设备而异。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.13-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12446997" type="application/octet-stream" sparkle:edSignature="OWAAApffkHZfZhVQTZpZ+8iczH9PikSZrIoDrRjHFnrYWAvPSb1NFWrRn8Ay0fjw9BMhK8+j2L2c6H26Pt/QBw=="/>
         </item>
     </channel>
 </rss>
