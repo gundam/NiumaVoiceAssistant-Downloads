@@ -3,6 +3,43 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.20-beta.1</title>
+            <pubDate>Thu, 03 Dec 2026 18:43:14 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.20-beta.1</link>
+            <sparkle:version>225</sparkle:version>
+            <sparkle:shortVersionString>0.20.20-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.20-beta.1（Build 225）
+
+本次更新修复工作记忆报告的手动整理入口、窗口再次打开时不置前，以及语音输入 AI 整理偶发校验失败的问题。
+
+## 工作记忆
+
+- 报告页恢复「立即整理」：只转写并整理尚未归入批次的已封存录音，不会重复生成已有报告。
+- 没有可处理的片段时给出明确提示；正在录制或转写的片段完成后会自动纳入下一次整理。
+- 报告仍读取已保存的半小时结果，不会为了刷新页面重复调用 AI。
+
+## 窗口再次打开
+
+- 从菜单栏或悬浮图标再次打开工作记忆时，总是恢复你最近访问的窗口（报告或采集管理），并取消隐藏、解除最小化、切到当前桌面置前，不再出现“点了没反应”。
+- 会议进行中，菜单项改为「显示会议窗口…」，再次点击只把窗口置前，不会误触结束；结束记录另设单独的菜单项。
+- 主窗口和会议悬浮窗同样补强了置前行为。
+
+## 语音输入整理
+
+- 整理时始终保留原文中的日期、时间、数字、否定、条件和决定，减少“原意校验失败、已保留原文”的情况。
+- 识别今天/今日、周三/星期三等日期同义词；校验失败或空输出时自动用更严格的要求重试一次。
+- 提高输出长度上限，减少长文本被截断；整理只调整文字，不改变原意。
+
+## 使用提示
+
+- 本机 Ollama 与线上模型均可用于整理；选择线上模型时，相关文字会发送到所选服务。
+- 工作记忆报告基于已有转写，AI 可能遗漏或误解信息，可在详情里展开原文核对。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.20-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12754216" type="application/octet-stream" sparkle:edSignature="gGOqWnCbmQ8xoA9CoKKs4gCIrOvxo52mcEYtAwZellJ5LmukPZwaQZx5DCJ8lYRUZ4wouaUizspLQf+h4ti6Dg=="/>
+        </item>
+        <item>
             <title>0.20.19-beta.1</title>
             <pubDate>Thu, 03 Dec 2026 10:27:52 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.19-beta.1</link>
@@ -51,31 +88,6 @@
 云端配置只读取默认提示词，不上传用户的录音、识别文字或密钥。使用 AI 整理时，文字是否发送到线上服务仍由你选择的 AI 模型决定。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.18-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12603006" type="application/octet-stream" sparkle:edSignature="TpbdPyKfPBFADvtL3NC7CTamD4SBd9ktl+4BrZKTZf/FJp1RfieoXnlrTyqt47GOfCntS2PeJgHA9bcrBHQ9BA=="/>
-        </item>
-        <item>
-            <title>0.20.17-beta.1</title>
-            <pubDate>Wed, 02 Dec 2026 12:44:55 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.17-beta.1</link>
-            <sparkle:version>222</sparkle:version>
-            <sparkle:shortVersionString>0.20.17-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.17-beta.1（Build 222）
-
-## 语音整理与多行文字
-
-- 修复语音整理结果进入确认窗口时换行被替换为空格的问题；编号、段落和复制内容保持结构。
-- 向支持的目标写入时保留整理后的多行文字；备忘录保留换行。
-- 向 Ghostty、cmux、iTerm2 或系统终端输入多行文字时，先显示确认窗口，供用户检查后粘贴。
-
-## 提示词测试
-
-- 测试页面显示当前 AI 模型、提示词保存状态及语音输入的 AI 整理开关状态。
-- 语音整理失败回退到原文时，确认窗口会明确提示。
-
-使用提示：终端中的换行可能执行命令，请在粘贴前检查内容。AI 输出请与原始识别文字核对。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.17-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12583252" type="application/octet-stream" sparkle:edSignature="xUwDpATK5sQG/T3b/RvkYgilaF/6lip09bb1PVJgVbszPPD1ZUPWAU+KUWdAD8AOHferz5cT/g4HEfjNeMK1Bg=="/>
         </item>
     </channel>
 </rss>
