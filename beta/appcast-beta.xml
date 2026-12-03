@@ -3,6 +3,35 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.19-beta.1</title>
+            <pubDate>Thu, 03 Dec 2026 10:27:52 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.19-beta.1</link>
+            <sparkle:version>224</sparkle:version>
+            <sparkle:shortVersionString>0.20.19-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.19-beta.1（Build 224）
+
+## 工作报告
+
+- 打开「工作记忆」即可看到工作报告，按「做了什么」「接下来要做」「待确认」浏览和统计事项。
+- 支持过去 30 分钟、1 小时、2 小时、今天和昨天。右上角的「选择日期」打开日历，可查看任意历史日期。
+- 所选范围没有可用转写时，显示最近可回顾的记录，并标明实际日期和时段。有报告就直接展示，只有转写时先展示原文预览。
+- 报告按已结束的半小时生成，较长时间范围汇总已有的半小时报告。使用本机 Ollama 时可自动整理，也可手动生成报告。
+
+## 片段和批次详情
+
+- AI 整理移到详情顶部，优先显示工作进展、讨论、后续行动和待确认事项。
+- 有原文依据的相关片段会按话题归在一起，可以核对时间和引文，或跳转到所属半小时。
+- 单段转写默认折叠，采集设置和详细记录可从报告底部打开。AI 整理可能遗漏或误解内容，可展开原文核对。
+
+## 语音整理默认提示词
+
+- 点击提示词页面的「恢复默认」时才读取云端默认提示词。已有的自定义提示词仍优先使用。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.19-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12748256" type="application/octet-stream" sparkle:edSignature="H9kutwEtkofIXn6pO0a4nzNcMGAH7fqrpTFzYLzD/7pru/X2aFEFi+sinbzRtnih1PL9SngrxwG+XWc5RSL/DQ=="/>
+        </item>
+        <item>
             <title>0.20.18-beta.1</title>
             <pubDate>Wed, 02 Dec 2026 13:22:36 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.18-beta.1</link>
@@ -47,36 +76,6 @@
 使用提示：终端中的换行可能执行命令，请在粘贴前检查内容。AI 输出请与原始识别文字核对。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.17-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12583252" type="application/octet-stream" sparkle:edSignature="xUwDpATK5sQG/T3b/RvkYgilaF/6lip09bb1PVJgVbszPPD1ZUPWAU+KUWdAD8AOHferz5cT/g4HEfjNeMK1Bg=="/>
-        </item>
-        <item>
-            <title>0.20.16-beta.1</title>
-            <pubDate>Wed, 02 Dec 2026 12:04:53 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.16-beta.1</link>
-            <sparkle:version>221</sparkle:version>
-            <sparkle:shortVersionString>0.20.16-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.16-beta.1（Build 221）
-
-## 语音文字工作台
-
-- 识别确认窗口可切换“整理后”和“识别原文”，分别编辑、复制；重新打开时默认显示整理后文字。
-- 自动收起后，可从悬浮助手的“查看文字”或菜单栏的“最近识别”重新打开。继续说话时，两种文字分别追加。
-- 最近一次文字保留在应用运行期间，并遵循已设置的自动清空时间；开始新的独立录音时清除。
-
-## 工作记忆
-
-- 日报提取未找到事项时，不再把提示语当作逐段整理结果，而是排队执行单段 AI 整理；旧版空结果提示会迁移到待整理状态。
-- 调整文字整理提示词，按说话顺序分段并在需要时列出步骤；批次有多条提取结果时分条显示。
-
-## 模型与窗口
-
-- 线上自定义 AI 模型可设置温度、输出上限及其参数名称，也可选择不发送；工作记忆请求失败时显示 HTTP 状态，便于排查。
-- 点击 Dock 图标时，优先恢复已打开或最小化的应用窗口。
-
-使用提示：线上模型参数的实际支持情况以服务商为准；AI 整理内容请结合识别原文核对。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.16-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12581576" type="application/octet-stream" sparkle:edSignature="2cKkgoqBKSGUJeKr/Ha/i0xCoWkvS3/+PcA+JgD2ffLeasgGQW5Q2t3/mGPbIm4980LWI52k7rJQN5cM+SXgAw=="/>
         </item>
     </channel>
 </rss>
