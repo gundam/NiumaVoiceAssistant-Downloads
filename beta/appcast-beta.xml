@@ -3,6 +3,23 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.25-beta.1</title>
+            <pubDate>Fri, 04 Dec 2026 14:18:46 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.25-beta.1</link>
+            <sparkle:version>230</sparkle:version>
+            <sparkle:shortVersionString>0.20.25-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.25-beta.1
+
+## 工作记忆
+
+- 减少查看长报告时的滚动卡顿。滚动期间合并后台更新，停下后刷新并保留当前阅读位置。
+- 摘要标题统一为「我做了什么」「我还要做什么」「我需要确认什么」。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.25-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12894683" type="application/octet-stream" sparkle:edSignature="DeKASme4I4japmjwAmZXAZgiu3gSA8HevMHW2ATpNUzzuIVpnPKJiaF3FiYBcmUdGwZ6P0WBAaz2BuOOqvNDCQ=="/>
+        </item>
+        <item>
             <title>0.20.24-beta.1</title>
             <pubDate>Fri, 04 Dec 2026 13:38:43 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.24-beta.1</link>
@@ -38,24 +55,6 @@
 - 无语音片段保留音频时，可以在已完成批次中手动重试转写。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.23-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12852930" type="application/octet-stream" sparkle:edSignature="3twD9ddyzSce/42obT1O23YJBp7OWO6T+9dMpNYRa69nXS7+mAGuzS1p++YVdoYz9kNmuh5ytk2bOyqMVrkwCg=="/>
-        </item>
-        <item>
-            <title>0.20.22-beta.1</title>
-            <pubDate>Fri, 04 Dec 2026 08:32:57 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.22-beta.1</link>
-            <sparkle:version>227</sparkle:version>
-            <sparkle:shortVersionString>0.20.22-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.22-beta.1
-
-- 「整理话题」从所选时段内已有的转写原文归纳谈话内容。工作、日常与其他内容都可以成为话题。
-- 话题筛选支持「全部话题」和单选。选中一个话题后直接展开要点、关系图和原文依据。
-- 半小时批次和手动单段整理使用同一套文字整理方法。录音没有识别到语音时，批次会单独标明。
-- 历史记录里的空结果标为「旧版 AI 整理无工作事项」。这些片段的原文仍可用于整理话题。
-- 「立即整理」处理尚未归入批次的已封存片段。「整理话题」按页面标出的实际日期和时段读取已有转写。没有数据时，页面会标明回退到的日期。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.22-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="12849209" type="application/octet-stream" sparkle:edSignature="8aKBx1PTtY4lQsNV8UMslKfqnV6T1XEesGEo/XD3hy4z9iRTLvecnqtfOw8S4ERu8DOhHcCNtriC4tncectlAg=="/>
         </item>
     </channel>
 </rss>
