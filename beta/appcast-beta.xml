@@ -3,6 +3,22 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.40-beta.1</title>
+            <pubDate>Wed, 09 Dec 2026 15:50:25 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.40-beta.1</link>
+            <sparkle:version>245</sparkle:version>
+            <sparkle:shortVersionString>0.20.40-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Cohere 实时字幕和下载体验
+
+- Cohere Transcribe 2 Nano 和 2B 在口述时显示实时字幕，松键后用完整录音生成最终文字。
+- 已选用的 Cohere 在空闲时后台加载，连续口述可以复用模型。需要临时加载时也能先开始录音。
+- 识别组件和模型分别显示实际下载百分比，校验和安装阶段显示动态进度条。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.40-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13294058" type="application/octet-stream" sparkle:edSignature="wGpC+dCiZdSVHblAk0JGNwlVrgSfDK3FPqI5QEbjSs23Ek8IUoibeX4Y5aiaUhE3ijhh4Z+nciSMTo2uCXQpAw=="/>
+        </item>
+        <item>
             <title>0.20.39-beta.1</title>
             <pubDate>Wed, 09 Dec 2026 15:12:32 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.39-beta.1</link>
