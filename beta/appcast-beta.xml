@@ -3,6 +3,29 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.44-beta.1</title>
+            <pubDate>Thu, 10 Dec 2026 07:41:39 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.44-beta.1</link>
+            <sparkle:version>249</sparkle:version>
+            <sparkle:shortVersionString>0.20.44-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.44-beta.1
+
+## 工作记忆
+
+- 「立即处理」会重试仍有原音的转写失败片段，并显示新入队、重试入队和原音不可用的段数。
+- 在「过去 30 分钟」等报告时段点「立即处理录音」，优先转写该时段。已经开始的录音转写会正常完成。
+- 转写进度随队列更新，和报告刷新分开。页面显示正在转写的录音及排队状态，并区分转写失败和 AI 整理失败。
+
+## 本版包含的语音输入功能
+
+- 在「语音指令」中启用并设置唤醒词和结束词，默认短语是「开始输入」「结束输入」。需要开启工作记忆的麦克风采集，并安装 Zipformer 中英流式模型。
+- 同时包含现有的两行实时听写预览、线上 AI 整理思考量配置、使用同一段样例比较模型耗时，以及工作记忆跟随所选本地识别模型。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.44-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13341938" type="application/octet-stream" sparkle:edSignature="myIWKr+X4krhXXZhIy7du8Wu/7D1JbQa22WUFiaVoOAhPvesnvS2KZiEsG9RLQrKgXHt7xwMJi6a0JXRShnUAQ=="/>
+        </item>
+        <item>
             <title>0.20.43-beta.1</title>
             <pubDate>Wed, 09 Dec 2026 22:31:18 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.43-beta.1</link>
@@ -34,150 +57,6 @@
 - 切换时，正在转写的片段会保留并用新模型重新处理。已完成的记录保持原样。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.42-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13303169" type="application/octet-stream" sparkle:edSignature="6wgQF+Dpb8JUi4fNVR2ZE9ccZ6qK9letpMAZ5bp/teXB5dYVXJI5sTkfv7WIIYZs/FJkAoQtvr6t3yV1NpScAg=="/>
-        </item>
-        <item>
-            <title>0.20.41-beta.1</title>
-            <pubDate>Wed, 09 Dec 2026 16:36:31 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.41-beta.1</link>
-            <sparkle:version>246</sparkle:version>
-            <sparkle:shortVersionString>0.20.41-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Cohere 实时字幕提速
-
-- Cohere Nano 和 2B 更快显示首条字幕，后续字幕刷新更及时。
-- 实时预览使用最近 6 秒的音频，内容相同时跳过重复刷新。松键后仍以完整录音生成最终文字。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.41-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13294350" type="application/octet-stream" sparkle:edSignature="1SJX7MvmLFpfZhFhbqX69YkNrPMF+Y/Ol2kfyGrVeWVObn5npYrFL4eqknmAFXt5/sTI16xQNrU5nFeIFIl6DQ=="/>
-        </item>
-        <item>
-            <title>0.20.40-beta.1</title>
-            <pubDate>Wed, 09 Dec 2026 15:50:25 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.40-beta.1</link>
-            <sparkle:version>245</sparkle:version>
-            <sparkle:shortVersionString>0.20.40-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Cohere 实时字幕和下载体验
-
-- Cohere Transcribe 2 Nano 和 2B 在口述时显示实时字幕，松键后用完整录音生成最终文字。
-- 已选用的 Cohere 在空闲时后台加载，连续口述可以复用模型。需要临时加载时也能先开始录音。
-- 识别组件和模型分别显示实际下载百分比，校验和安装阶段显示动态进度条。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.40-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13294058" type="application/octet-stream" sparkle:edSignature="wGpC+dCiZdSVHblAk0JGNwlVrgSfDK3FPqI5QEbjSs23Ek8IUoibeX4Y5aiaUhE3ijhh4Z+nciSMTo2uCXQpAw=="/>
-        </item>
-        <item>
-            <title>0.20.39-beta.1</title>
-            <pubDate>Wed, 09 Dec 2026 15:12:32 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.39-beta.1</link>
-            <sparkle:version>244</sparkle:version>
-            <sparkle:shortVersionString>0.20.39-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Cohere 模型一键安装
-
-- 在「语音识别模型」点 Cohere Transcribe 2 Nano 或 2B 的「下载模型」。App 会自动安装识别组件并继续下载模型。
-- 上次下载失败可以直接点「重试下载」。如果模型权重已下载，点「完成安装」即可。
-- 两款模型首次共用约 150 MB 的识别组件，安装后在 Apple 芯片的 GPU 上本地转写。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.39-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13290299" type="application/octet-stream" sparkle:edSignature="jvF356BxUm+x5VO+BPphPqI7YLo8UvAAw8FkDgSgpADfYrAQNEga3h7IjTJd0YVlu5FAY1sOVyoNYByjxYJfCQ=="/>
-        </item>
-        <item>
-            <title>0.20.38-beta.1</title>
-            <pubDate>Wed, 09 Dec 2026 13:14:43 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.38-beta.1</link>
-            <sparkle:version>243</sparkle:version>
-            <sparkle:shortVersionString>0.20.38-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 本次更新
-
-- Cohere 优先使用本机已有的 Apple 芯片版 Python 3.11–3.15，找不到兼容版本时才下载 Python 3.13。
-- Cohere 模型上方新增「获取 Python…」。遇到 Python 下载证书错误时，可从官网下载兼容的 macOS 版，安装后回到模型页重试。
-- 单击桌面牛马图标，可把已打开的窗口带回前台，包括最小化的窗口。正在等待确认的对话框会优先显示，拖动和右键菜单照常使用。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.38-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13290443" type="application/octet-stream" sparkle:edSignature="dM/wmUDEXc94Tn/uc8Q6C3ls2PpVO6TwpZTHMJWigDjrFE1gpkzmy27rf2Qdt0FoUdaE4RwLefrQzXslv5ejCg=="/>
-        </item>
-        <item>
-            <title>0.20.37-beta.1</title>
-            <pubDate>Wed, 09 Dec 2026 10:08:21 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.37-beta.1</link>
-            <sparkle:version>242</sparkle:version>
-            <sparkle:shortVersionString>0.20.37-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 本次更新
-
-- Cohere 运行环境的下载使用 macOS 系统证书库。
-- 首次安装失败时，会显示出错阶段，包括 Python 准备、MLX 依赖安装和 GPU 自检。可识别的证书、网络和磁盘错误会显示对应提示。
-- Cohere Nano 和完整版 2B 可在「语音识别模型」中选择。首次安装运行环境仍需本机已有 uv。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.37-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13286652" type="application/octet-stream" sparkle:edSignature="4Wc0A8PRU8WQOYJ+Sq7cKARUlJv4OuTnCIM2Lnh4ytJKp6rqwe/iL9P6fGFi0r00qm5nv12JnGmaaI++s0D9Dw=="/>
-        </item>
-        <item>
-            <title>0.20.36-beta.1</title>
-            <pubDate>Wed, 09 Dec 2026 08:18:52 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.36-beta.1</link>
-            <sparkle:version>241</sparkle:version>
-            <sparkle:shortVersionString>0.20.36-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手 · Cohere 体验版
-
-- 「语音识别模型」加入 Cohere Transcribe 2 Nano 和完整 2B。Apple 芯片 Mac 上使用 MLX 离线口述，松键后出字。
-- 「语音识别对比」可以用同一段录音比较 Cohere、Whisper 和 Qwen。
-- 首次下载模型需要联网。需要安装 Cohere 运行环境时，App 使用本机已有的 uv。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.36-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13283205" type="application/octet-stream" sparkle:edSignature="FGn2PbSRukjvhaw5bG15hrVTl7sFAaXPlUt6VQviAK8Z3kCIJmIg3uDDNNE7FNc6AHhjwQvj9LhGFvxudmrfBQ=="/>
-        </item>
-        <item>
-            <title>0.20.35-beta.1</title>
-            <pubDate>Tue, 08 Dec 2026 12:17:34 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.35-beta.1</link>
-            <sparkle:version>240</sparkle:version>
-            <sparkle:shortVersionString>0.20.35-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 本次更新
-
-- **语音输入**。开始录音时，现有助手图标会移到屏幕中央偏下，停止录音后自动回到右下角。实时识别预览随图标移动。
-- **工作记忆**。在「采集设置与记录…」可以把「片段最长时长」设为 2 分钟或 5 分钟。默认 2 分钟，设置从下一段生效。说话后连续安静约 3 秒仍会提前封段。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.35-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13240420" type="application/octet-stream" sparkle:edSignature="L075+YzZgQJFkNOdFaEYldMp3YZkRwOMRg0psxDfL/vTHPWT6rie6CAuhDJtn1nwTTv5SL2UbIUjHc4DfHIgBQ=="/>
-        </item>
-        <item>
-            <title>0.20.34-beta.1</title>
-            <pubDate>Tue, 08 Dec 2026 08:47:34 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.34-beta.1</link>
-            <sparkle:version>239</sparkle:version>
-            <sparkle:shortVersionString>0.20.34-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 本次更新
-
-- **语音识别对比**。在「语音识别模型…」窗口打开「语音识别对比…」，可以直接录音或导入音频，用同一段录音比较 Whisper 与已准备好的 Qwen 模型。
-- **Prompt 和幻觉测试**。输入 Prompt 或载入专有词库，比较开启前后的结果。也可以把纯背景音标为「预期无人声」，查看哪些配置仍输出了文字，并粘贴人工参考或微信结果进行对照。单次测试录音最多 120 秒。
-- **工作记忆**。记录列表支持时间正序和倒序。启用的专有词可用于后续工作记忆转写。AI 会把它判定为无关背景的重复对白放入「无意义内容」复核区，供回听确认。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.34-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13238634" type="application/octet-stream" sparkle:edSignature="TjD0oD8SgEBIBphF6Q69i82VDIZ88NLMKtP8nows4OMpW7+xES+MaDc4NiPQ4udpSq2z2tfar1ogBo04BiEjDA=="/>
-        </item>
-        <item>
-            <title>0.20.33-beta.1</title>
-            <pubDate>Mon, 07 Dec 2026 15:57:38 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.33-beta.1</link>
-            <sparkle:version>238</sparkle:version>
-            <sparkle:shortVersionString>0.20.33-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.33-beta.1
-
-## 工作记忆
-
-- 原音回听新增「跳过长静音」。开启后缩短较长的安静间隔，可随时切回完整原音。
-- 话题筛选新增「无意义内容」。可集中复核 AI 判为背景的总结、未识别到语音的录音，以及手动标记的话题。手动标记可取消，复核区不会触发自动删除。
-- 可从「搜索记录…」按关键字定位转写或整理结果，再确认删除选中的片段。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.33-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13171311" type="application/octet-stream" sparkle:edSignature="ES5SPeN7rEJGTfUs1uIZEshUyiCBu8uwJ8z1/IcFbftp4WKRsZEHaAc7rSbket0xzY+/qHvwfIPjJoYHrO3hAw=="/>
         </item>
     </channel>
 </rss>
