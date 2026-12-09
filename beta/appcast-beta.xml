@@ -3,6 +3,22 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.42-beta.1</title>
+            <pubDate>Wed, 09 Dec 2026 17:26:32 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.42-beta.1</link>
+            <sparkle:version>247</sparkle:version>
+            <sparkle:shortVersionString>0.20.42-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 口述与工作记忆同步选用本地模型
+
+- 在「语音识别模型」切换一次，口述输入和工作记忆后台转写会使用同一个本地模型。
+- 「工作记忆」首页和记录管理页顶部显示当前转写模型。模型或识别组件缺失时会标明。
+- 切换时，正在转写的片段会保留并用新模型重新处理。已完成的记录保持原样。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.42-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13303169" type="application/octet-stream" sparkle:edSignature="6wgQF+Dpb8JUi4fNVR2ZE9ccZ6qK9letpMAZ5bp/teXB5dYVXJI5sTkfv7WIIYZs/FJkAoQtvr6t3yV1NpScAg=="/>
+        </item>
+        <item>
             <title>0.20.41-beta.1</title>
             <pubDate>Wed, 09 Dec 2026 16:36:31 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.41-beta.1</link>
