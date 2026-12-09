@@ -3,6 +3,22 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.38-beta.1</title>
+            <pubDate>Wed, 09 Dec 2026 13:14:43 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.38-beta.1</link>
+            <sparkle:version>243</sparkle:version>
+            <sparkle:shortVersionString>0.20.38-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 本次更新
+
+- Cohere 优先使用本机已有的 Apple 芯片版 Python 3.11–3.15，找不到兼容版本时才下载 Python 3.13。
+- Cohere 模型上方新增「获取 Python…」。遇到 Python 下载证书错误时，可从官网下载兼容的 macOS 版，安装后回到模型页重试。
+- 单击桌面牛马图标，可把已打开的窗口带回前台，包括最小化的窗口。正在等待确认的对话框会优先显示，拖动和右键菜单照常使用。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.38-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13290443" type="application/octet-stream" sparkle:edSignature="dM/wmUDEXc94Tn/uc8Q6C3ls2PpVO6TwpZTHMJWigDjrFE1gpkzmy27rf2Qdt0FoUdaE4RwLefrQzXslv5ejCg=="/>
+        </item>
+        <item>
             <title>0.20.37-beta.1</title>
             <pubDate>Wed, 09 Dec 2026 10:08:21 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.37-beta.1</link>
