@@ -3,6 +3,22 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.36-beta.1</title>
+            <pubDate>Wed, 09 Dec 2026 08:18:52 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.36-beta.1</link>
+            <sparkle:version>241</sparkle:version>
+            <sparkle:shortVersionString>0.20.36-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手 · Cohere 体验版
+
+- 「语音识别模型」加入 Cohere Transcribe 2 Nano 和完整 2B。Apple 芯片 Mac 上使用 MLX 离线口述，松键后出字。
+- 「语音识别对比」可以用同一段录音比较 Cohere、Whisper 和 Qwen。
+- 首次下载模型需要联网。需要安装 Cohere 运行环境时，App 使用本机已有的 uv。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.36-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13283205" type="application/octet-stream" sparkle:edSignature="FGn2PbSRukjvhaw5bG15hrVTl7sFAaXPlUt6VQviAK8Z3kCIJmIg3uDDNNE7FNc6AHhjwQvj9LhGFvxudmrfBQ=="/>
+        </item>
+        <item>
             <title>0.20.35-beta.1</title>
             <pubDate>Tue, 08 Dec 2026 12:17:34 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.35-beta.1</link>
