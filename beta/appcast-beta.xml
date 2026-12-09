@@ -3,6 +3,23 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.43-beta.1</title>
+            <pubDate>Wed, 09 Dec 2026 22:31:18 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.43-beta.1</link>
+            <sparkle:version>248</sparkle:version>
+            <sparkle:shortVersionString>0.20.43-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 语音输入和线上 AI 整理
+
+- 录音时只显示一个实时预览，通常在助手下方，最多两行。
+- 在「AI 整理提示词」里，用同一段样例比较不同模型和思考量，查看整理结果与实际耗时。测试选择仅用于当次请求，现有提示词原样保留。
+- 「线上模型配置」可为语音整理选择低思考量或关闭思考，支持情况取决于服务。模型达到输出上限时保留原文。
+- 可在「语音指令」中自定义开始和结束短语。此功能需要开启工作记忆的麦克风采集，并安装 Zipformer 实时模型。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.43-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13330968" type="application/octet-stream" sparkle:edSignature="VM9UxNo2Dt6vW/YKgcJIMw7+n+iF49TbGEZ+vgmLjSAVol6ZV0oltYJRHvjYIuQHDvxCFyk9FIjdXTaC+wxCBw=="/>
+        </item>
+        <item>
             <title>0.20.42-beta.1</title>
             <pubDate>Wed, 09 Dec 2026 17:26:32 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.42-beta.1</link>
