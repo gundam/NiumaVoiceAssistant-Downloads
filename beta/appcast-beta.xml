@@ -3,6 +3,21 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.41-beta.1</title>
+            <pubDate>Wed, 09 Dec 2026 16:36:31 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.41-beta.1</link>
+            <sparkle:version>246</sparkle:version>
+            <sparkle:shortVersionString>0.20.41-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## Cohere 实时字幕提速
+
+- Cohere Nano 和 2B 更快显示首条字幕，后续字幕刷新更及时。
+- 实时预览使用最近 6 秒的音频，内容相同时跳过重复刷新。松键后仍以完整录音生成最终文字。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.41-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13294350" type="application/octet-stream" sparkle:edSignature="1SJX7MvmLFpfZhFhbqX69YkNrPMF+Y/Ol2kfyGrVeWVObn5npYrFL4eqknmAFXt5/sTI16xQNrU5nFeIFIl6DQ=="/>
+        </item>
+        <item>
             <title>0.20.40-beta.1</title>
             <pubDate>Wed, 09 Dec 2026 15:50:25 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.40-beta.1</link>
