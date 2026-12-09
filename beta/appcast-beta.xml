@@ -3,6 +3,22 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.37-beta.1</title>
+            <pubDate>Wed, 09 Dec 2026 10:08:21 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.37-beta.1</link>
+            <sparkle:version>242</sparkle:version>
+            <sparkle:shortVersionString>0.20.37-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 本次更新
+
+- Cohere 运行环境的下载使用 macOS 系统证书库。
+- 首次安装失败时，会显示出错阶段，包括 Python 准备、MLX 依赖安装和 GPU 自检。可识别的证书、网络和磁盘错误会显示对应提示。
+- Cohere Nano 和完整版 2B 可在「语音识别模型」中选择。首次安装运行环境仍需本机已有 uv。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.37-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13286652" type="application/octet-stream" sparkle:edSignature="4Wc0A8PRU8WQOYJ+Sq7cKARUlJv4OuTnCIM2Lnh4ytJKp6rqwe/iL9P6fGFi0r00qm5nv12JnGmaaI++s0D9Dw=="/>
+        </item>
+        <item>
             <title>0.20.36-beta.1</title>
             <pubDate>Wed, 09 Dec 2026 08:18:52 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.36-beta.1</link>
