@@ -3,6 +3,21 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.45-beta.1</title>
+            <pubDate>Thu, 10 Dec 2026 14:38:28 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.45-beta.1</link>
+            <sparkle:version>250</sparkle:version>
+            <sparkle:shortVersionString>0.20.45-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.45-beta.1
+
+- 语音指令听写更容易识别「结束输入」。结束词独立成句时，即使尾音漏识别、被识别为同音字，或混入少量语气音，也能在符合条件时结束听写并交付正文。「结束输入法」等正文会继续听写。
+- 会议转写沿用已选择的本机语音识别模型。Apple 备忘录暂时不可用时，可以继续在会议窗口查看和复制转写。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.45-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13356347" type="application/octet-stream" sparkle:edSignature="NQXXGzlZzqcwNz72H2DBs94CraPXrnNa8ROWhyUHdKDnf0pXGh9OKNvv1UKYHl1vMnkm/Dk2NxvD2hDfLwr5Dg=="/>
+        </item>
+        <item>
             <title>0.20.44-beta.1</title>
             <pubDate>Thu, 10 Dec 2026 07:41:39 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.44-beta.1</link>
@@ -41,22 +56,6 @@
 - 可在「语音指令」中自定义开始和结束短语。此功能需要开启工作记忆的麦克风采集，并安装 Zipformer 实时模型。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.43-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13330968" type="application/octet-stream" sparkle:edSignature="VM9UxNo2Dt6vW/YKgcJIMw7+n+iF49TbGEZ+vgmLjSAVol6ZV0oltYJRHvjYIuQHDvxCFyk9FIjdXTaC+wxCBw=="/>
-        </item>
-        <item>
-            <title>0.20.42-beta.1</title>
-            <pubDate>Wed, 09 Dec 2026 17:26:32 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.42-beta.1</link>
-            <sparkle:version>247</sparkle:version>
-            <sparkle:shortVersionString>0.20.42-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 口述与工作记忆同步选用本地模型
-
-- 在「语音识别模型」切换一次，口述输入和工作记忆后台转写会使用同一个本地模型。
-- 「工作记忆」首页和记录管理页顶部显示当前转写模型。模型或识别组件缺失时会标明。
-- 切换时，正在转写的片段会保留并用新模型重新处理。已完成的记录保持原样。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.42-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13303169" type="application/octet-stream" sparkle:edSignature="6wgQF+Dpb8JUi4fNVR2ZE9ccZ6qK9letpMAZ5bp/teXB5dYVXJI5sTkfv7WIIYZs/FJkAoQtvr6t3yV1NpScAg=="/>
         </item>
     </channel>
 </rss>
