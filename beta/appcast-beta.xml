@@ -3,6 +3,23 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.47-beta.1</title>
+            <pubDate>Fri, 11 Dec 2026 19:24:10 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.47-beta.1</link>
+            <sparkle:version>252</sparkle:version>
+            <sparkle:shortVersionString>0.20.47-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.47-beta.1
+
+- 工作记忆的最近 30 分钟继续优先：现在不只是转写，逐段 AI 整理和批次汇总也先处理最近半小时的内容，较早的积压保留在后面继续处理。
+- 自动报告和批次汇总遇到个别片段内容无效（格式、引用或超时）时，只标记该段失败并继续处理其他内容，不再让整份报告失败后从头重跑，避免长时间卡在“汇总中”。
+- 麦克风或系统声音采集中断后，设备类错误在快速重试耗尽后仍会每 5 分钟自动重试；设备恢复后采集会自动继续，不再需要手动恢复。
+- 建议更新后打开一次工作记忆，确认采集和最近半小时的总结恢复正常。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.47-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13368160" type="application/octet-stream" sparkle:edSignature="nMZobdUMNQGa/uBgWzf4KJqd5VD29+H+xtpH7DZHryOqFeD1MoiEY5tvzwCuc5fRJkwFi/rotCkK3Cq0o0JuCA=="/>
+        </item>
+        <item>
             <title>0.20.46-beta.1</title>
             <pubDate>Thu, 10 Dec 2026 17:23:25 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.46-beta.1</link>
@@ -32,29 +49,6 @@
 - 会议转写沿用已选择的本机语音识别模型。Apple 备忘录暂时不可用时，可以继续在会议窗口查看和复制转写。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.45-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13356347" type="application/octet-stream" sparkle:edSignature="NQXXGzlZzqcwNz72H2DBs94CraPXrnNa8ROWhyUHdKDnf0pXGh9OKNvv1UKYHl1vMnkm/Dk2NxvD2hDfLwr5Dg=="/>
-        </item>
-        <item>
-            <title>0.20.44-beta.1</title>
-            <pubDate>Thu, 10 Dec 2026 07:41:39 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.44-beta.1</link>
-            <sparkle:version>249</sparkle:version>
-            <sparkle:shortVersionString>0.20.44-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.44-beta.1
-
-## 工作记忆
-
-- 「立即处理」会重试仍有原音的转写失败片段，并显示新入队、重试入队和原音不可用的段数。
-- 在「过去 30 分钟」等报告时段点「立即处理录音」，优先转写该时段。已经开始的录音转写会正常完成。
-- 转写进度随队列更新，和报告刷新分开。页面显示正在转写的录音及排队状态，并区分转写失败和 AI 整理失败。
-
-## 本版包含的语音输入功能
-
-- 在「语音指令」中启用并设置唤醒词和结束词，默认短语是「开始输入」「结束输入」。需要开启工作记忆的麦克风采集，并安装 Zipformer 中英流式模型。
-- 同时包含现有的两行实时听写预览、线上 AI 整理思考量配置、使用同一段样例比较模型耗时，以及工作记忆跟随所选本地识别模型。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.44-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13341938" type="application/octet-stream" sparkle:edSignature="myIWKr+X4krhXXZhIy7du8Wu/7D1JbQa22WUFiaVoOAhPvesnvS2KZiEsG9RLQrKgXHt7xwMJi6a0JXRShnUAQ=="/>
         </item>
     </channel>
 </rss>
