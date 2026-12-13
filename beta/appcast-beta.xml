@@ -3,6 +3,28 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.51-beta.1</title>
+            <pubDate>Sun, 13 Dec 2026 21:33:05 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.51-beta.1</link>
+            <sparkle:version>256</sparkle:version>
+            <sparkle:shortVersionString>0.20.51-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.51-beta.1
+
+## 工作记忆
+
+- 新版「工作总结」集中展示本段重点、待办和待确认事项。跟进已有事件时，可以对照此前和本次进展，查看原文或回听录音。
+- 「事件历史」支持跨时段搜索已归档事件。「待办事项」跟随当前时间范围。原来的分类报告可从「分类明细」打开。
+- 自动模式下，每段录音结束后即排队转写，每 5 分钟检查新增内容。繁忙、断网或复核重试时，结果可能稍后出现。
+- 工作记忆复用本地 Cohere 转写引擎，减少重复加载，空闲时会保留部分内存。使用官方 DeepSeek 接口时优先整批整理，保留事实复核。
+- 本机 SQLite 索引帮助查找相关事件，无需另下向量模型。若选择线上 AI，整理和归并所需的转写、候选事件摘要及相关引文可能发送至所配置的服务。
+
+建议试用时核对跨时段跟进是否关联正确，尤其是涉及多个客户的相似事项。重要决定和待办请对照原文确认。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.51-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13962710" type="application/octet-stream" sparkle:edSignature="nDxmNNmzSfMng3JJyiLrr9uJUYasZrIca7KqTfd+d9GSnrrad6A9iTJ6VgkuYckp0NzUH1tO90v/5A0UoJZBBA=="/>
+        </item>
+        <item>
             <title>0.20.50-beta.1</title>
             <pubDate>Sat, 12 Dec 2026 21:34:02 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.50-beta.1</link>
@@ -35,24 +57,6 @@
 - 本版本同时包含当前工作树中其他进行中的改动。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.49-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13560714" type="application/octet-stream" sparkle:edSignature="K0InNm3bFtrJ2zZ/UBNziiUg+BO/zBK9IPq9eljV+EmaLpiSML071pXYiew9rpkdfHf0uRmQj5lJD8t8nrz0Bw=="/>
-        </item>
-        <item>
-            <title>0.20.48-beta.1</title>
-            <pubDate>Sat, 12 Dec 2026 13:44:32 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.48-beta.1</link>
-            <sparkle:version>253</sparkle:version>
-            <sparkle:shortVersionString>0.20.48-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.48-beta.1
-
-- 工作记忆的半小时报告预留 5 分钟给转写，并按 5 分钟对齐。已开始整理的短时段会续跑原窗口，保留已复核的进度。
-- 半小时、一小时、两小时、今天和昨天共享已复核话题。新增、补录或更正的转写才会送去整理，合并到已有话题前会复核。
-- 近期转写、历史转写和 AI 整理使用独立队列。线上 AI 可并行处理两批原文，等待 API 响应时本地转写继续。
-- Zipformer 中英 INT8 新增第二路历史转写，近期转写保有独立队列。Cohere 2B 沿用单路历史转写，本机对比中增加第二路的提速不明显。
-- 日报提示词预览会拒绝无法在原文核对的引用，并显示失败原因。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.48-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13470003" type="application/octet-stream" sparkle:edSignature="istNiovRXUrjgxNmFlm/HDHaahcEYouT+kEwLTU/3S0t5MZbqMZB2xTEK/MOe0wFg5QhYL9vqAgKyQ7ELr7NDA=="/>
         </item>
     </channel>
 </rss>
