@@ -3,60 +3,28 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
-            <title>0.20.51-beta.1</title>
-            <pubDate>Sun, 13 Dec 2026 21:33:05 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.51-beta.1</link>
-            <sparkle:version>256</sparkle:version>
-            <sparkle:shortVersionString>0.20.51-beta.1</sparkle:shortVersionString>
+            <title>0.20.52-beta.1</title>
+            <pubDate>Mon, 14 Dec 2026 07:45:53 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.52-beta.1</link>
+            <sparkle:version>257</sparkle:version>
+            <sparkle:shortVersionString>0.20.52-beta.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.51-beta.1
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.52-beta.1
 
-## 工作记忆
+## 工作记忆与 AI 整理
 
-- 新版「工作总结」集中展示本段重点、待办和待确认事项。跟进已有事件时，可以对照此前和本次进展，查看原文或回听录音。
-- 「事件历史」支持跨时段搜索已归档事件。「待办事项」跟随当前时间范围。原来的分类报告可从「分类明细」打开。
-- 自动模式下，每段录音结束后即排队转写，每 5 分钟检查新增内容。繁忙、断网或复核重试时，结果可能稍后出现。
-- 工作记忆复用本地 Cohere 转写引擎，减少重复加载，空闲时会保留部分内存。使用官方 DeepSeek 接口时优先整批整理，保留事实复核。
-- 本机 SQLite 索引帮助查找相关事件，无需另下向量模型。若选择线上 AI，整理和归并所需的转写、候选事件摘要及相关引文可能发送至所配置的服务。
+- 工作记忆保留 Cohere 的转写原文，方便对照录音。单段整理只在送给 AI 的副本中缩短连续乱码，不改动原文。
+- 单段整理、话题整理、日报和工作回顾会提示 AI 忽略机械重复和乱码，保留前后的有效信息、数字变化、否定与更正。只有噪声时，单段整理会提示未识别到有效内容。
+- 调整工作记忆设置布局，常用录音选项更集中。支持用原文摘录预览整理提示词的效果。
 
-建议试用时核对跨时段跟进是否关联正确，尤其是涉及多个客户的相似事项。重要决定和待办请对照原文确认。
+## 语音输入
+
+- Cohere 实时预览会过滤明显的循环。听写结束后若检测到异常重复或乱码，会切短对应片段重试，避免把大段重复文字写入其他应用。
+
+AI 整理无法找回漏听的内容。重要数字、决定和待办请对照原文或回听录音确认。
 ]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.51-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13962710" type="application/octet-stream" sparkle:edSignature="nDxmNNmzSfMng3JJyiLrr9uJUYasZrIca7KqTfd+d9GSnrrad6A9iTJ6VgkuYckp0NzUH1tO90v/5A0UoJZBBA=="/>
-        </item>
-        <item>
-            <title>0.20.50-beta.1</title>
-            <pubDate>Sat, 12 Dec 2026 21:34:02 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.50-beta.1</link>
-            <sparkle:version>255</sparkle:version>
-            <sparkle:shortVersionString>0.20.50-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.50-beta.1
-
-- 工作记忆：「立即生成报告」改为以点击时刻为界。停在最新位置点击时，窗口会先调整为「过去 30 分钟 → 现在」，再生成并复核；连续点击会继续前移到新的当前时间，不再受 5 分钟对齐窗口的限制。
-- 窗口内还没有可用转写时，按钮不再消失，而是提示片段数与已转写数，便于区分「没有声音」和「转写还没完成」。
-- 保留上一版的 AI 整理提示词预设（默认一 / 默认二 / 自定义）与 12 条内置测试样例。
-- 本版本同时包含当前工作树中其他进行中的改动。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.50-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13560910" type="application/octet-stream" sparkle:edSignature="oRjg3zFrl/ahbPQbpeifaqLgUtqthlYkuXh2My/jYlI8jm/I3BdHMEZFF94+E64XzAex4e2QvAkV0gzaEj3OCw=="/>
-        </item>
-        <item>
-            <title>0.20.49-beta.1</title>
-            <pubDate>Sat, 12 Dec 2026 21:14:21 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.49-beta.1</link>
-            <sparkle:version>254</sparkle:version>
-            <sparkle:shortVersionString>0.20.49-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.49-beta.1
-
-- AI 整理提示词页新增「默认一 / 默认二 / 自定义」预设。默认一保持原有规则；默认二针对口语转写重新整理：去口头禅和自我纠正、补标点分段、并列内容转列表、只改明显的同音错字，原有内容不总结、不扩写。自定义仍是本机保存的提示词。
-- 切换预设后仍需点「保存到本机」才生效；直接保存内置预设不会被存成一份会过期的自定义副本。
-- 测试区内置 12 条语音转写样例（口头禅、自我纠正、并列列表、明确换行、已通顺句子、数字日期、专有名词、同音错字、长口述、中英混说、极短输入、多话题分段），打开页面即载入第 1 条，换模型对比时使用同一批原文。
-- 本版本同时包含当前工作树中其他进行中的改动。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.49-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13560714" type="application/octet-stream" sparkle:edSignature="K0InNm3bFtrJ2zZ/UBNziiUg+BO/zBK9IPq9eljV+EmaLpiSML071pXYiew9rpkdfHf0uRmQj5lJD8t8nrz0Bw=="/>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.52-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13990975" type="application/octet-stream" sparkle:edSignature="hkgqagAMbCTWWuWTglChueqPgMLq5i5+kn3m2oXZrUSxj0/EVwJUPRNCiOenwp4/kgwbinvgfohSPBZaUKpNAw=="/>
         </item>
     </channel>
 </rss>
