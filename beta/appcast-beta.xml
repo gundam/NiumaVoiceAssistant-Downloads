@@ -3,6 +3,25 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.55-beta.1</title>
+            <pubDate>Mon, 14 Dec 2026 15:42:16 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.55-beta.1</link>
+            <sparkle:version>260</sparkle:version>
+            <sparkle:shortVersionString>0.20.55-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.55-beta.1
+
+## 工作记忆
+
+- 话题详情先展示确认结果，再展开事情经过、下一步和待确认事项。跨录音的话题保留前情与原文入口。
+- 按时间展示提议、决定、进展、取消和验证等变更。点击对应条目即可核对原文与录音。
+- 改进 DeepSeek 的话题整理。把同一件事的关键转折串起来，为独立事项分别成篇，保留条件及仍待确定的信息。
+- 「整理提示词」新增话题正文规则和写作偏好示例。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.55-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14066908" type="application/octet-stream" sparkle:edSignature="xAAb9B7QrxOV8+mIyPk+e70Jwf6sPd1+oZf46jmZsXvqqXK05PxH2vvdoFDaTxSjzanEhSyxg5ZTIIHz5X+DBA=="/>
+        </item>
+        <item>
             <title>0.20.54-beta.1</title>
             <pubDate>Mon, 14 Dec 2026 12:36:40 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.54-beta.1</link>
@@ -41,30 +60,6 @@
 已选择「口语整理」的用户更新后即可使用新模板。自定义提示词和模型选择保持不变。不同模型的整理效果有差异，请对照原文核对重要数字和条件。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.53-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13994975" type="application/octet-stream" sparkle:edSignature="dyezPc6ekReKvkahpzZ7L/jWSpGoVcqd4dpiAemv/kdaKj6TAb5MYyJwFFfzUrs2OIMikZ6kbFwHNF+SnO7dBg=="/>
-        </item>
-        <item>
-            <title>0.20.52-beta.1</title>
-            <pubDate>Mon, 14 Dec 2026 07:45:53 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.52-beta.1</link>
-            <sparkle:version>257</sparkle:version>
-            <sparkle:shortVersionString>0.20.52-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.52-beta.1
-
-## 工作记忆与 AI 整理
-
-- 工作记忆保留 Cohere 的转写原文，方便对照录音。单段整理只在送给 AI 的副本中缩短连续乱码，不改动原文。
-- 单段整理、话题整理、日报和工作回顾会提示 AI 忽略机械重复和乱码，保留前后的有效信息、数字变化、否定与更正。只有噪声时，单段整理会提示未识别到有效内容。
-- 调整工作记忆设置布局，常用录音选项更集中。支持用原文摘录预览整理提示词的效果。
-
-## 语音输入
-
-- Cohere 实时预览会过滤明显的循环。听写结束后若检测到异常重复或乱码，会切短对应片段重试，避免把大段重复文字写入其他应用。
-
-AI 整理无法找回漏听的内容。重要数字、决定和待办请对照原文或回听录音确认。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.52-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13990975" type="application/octet-stream" sparkle:edSignature="hkgqagAMbCTWWuWTglChueqPgMLq5i5+kn3m2oXZrUSxj0/EVwJUPRNCiOenwp4/kgwbinvgfohSPBZaUKpNAw=="/>
         </item>
     </channel>
 </rss>
