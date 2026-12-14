@@ -3,6 +3,26 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.53-beta.1</title>
+            <pubDate>Mon, 14 Dec 2026 09:04:27 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.53-beta.1</link>
+            <sparkle:version>258</sparkle:version>
+            <sparkle:shortVersionString>0.20.53-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.53-beta.1
+
+## 语音输入 · 口语整理
+
+- 更新「默认二 · 口语整理」提示词，让 AI 结合上下文清理重复和接话用语，保留真实提问、引用和语气。
+- 多话题长口述可按主题分段，区分当前要求、明确作废的方案和待确认的问题。
+- 提示词测试新增 5 条样例，共 17 条，可对比不同模型处理审批条件、临时改口和引用的效果。
+
+已选择「口语整理」的用户更新后即可使用新模板。自定义提示词和模型选择保持不变。不同模型的整理效果有差异，请对照原文核对重要数字和条件。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.53-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="13994975" type="application/octet-stream" sparkle:edSignature="dyezPc6ekReKvkahpzZ7L/jWSpGoVcqd4dpiAemv/kdaKj6TAb5MYyJwFFfzUrs2OIMikZ6kbFwHNF+SnO7dBg=="/>
+        </item>
+        <item>
             <title>0.20.52-beta.1</title>
             <pubDate>Mon, 14 Dec 2026 07:45:53 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.52-beta.1</link>
