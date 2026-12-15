@@ -3,23 +3,26 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
-            <title>0.20.56-beta.1</title>
-            <pubDate>Mon, 14 Dec 2026 22:29:43 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.56-beta.1</link>
-            <sparkle:version>261</sparkle:version>
-            <sparkle:shortVersionString>0.20.56-beta.1</sparkle:shortVersionString>
+            <title>0.20.57-beta.1</title>
+            <pubDate>Tue, 15 Dec 2026 14:37:48 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.57-beta.1</link>
+            <sparkle:version>262</sparkle:version>
+            <sparkle:shortVersionString>0.20.57-beta.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.56-beta.1
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.57-beta.1
 
 ## 工作记忆
 
-- 合并后的话题只在所选范围内最近一次更新的时段显示。切换正序和倒序时，话题仍只出现一次。详情保留完整经过和此前关联的录音。
-- 点击时间轴上的早期录音，可以直接查看对应片段。修复同一时段的短录音可能指向其他话题的问题。
-- 尚未生成有效话题的录音也会显示在时间轴上，方便回听或查看转写。目录不再显示只有标题、没有可核对内容的空话题。
-- 改进跨时段的话题关联，整理时会参考此前讨论过的细节。切换左侧话题时保留阅读位置，并修复事件卡片偶尔出现大片空白的问题。
+- 在「过去 1 小时」里，整理时会参考同一件事前后的讨论。生成完整经过后，卡片会把起因、方案变化和最新进展放在一起。中途聊了别的事再接着说，卡片会标出分几次讨论。
+- 展开「查看依据」可以核对原话和回听录音。完整历史保留各次讨论的时间，查看长记录时按需展开细节。
+- 可以在工作记忆的「更多设置 → 故事模型」填写同一服务上的另一个模型名。原模型提取事实，故事模型负责关联、写作和复核。留空沿用当前模型。启用后可能增加推理时间和线上费用。
+
+## 试用提示
+
+设置只影响后续整理，不会批量改写历史。多件事频繁穿插时，同一件事仍可能被拆成多个话题。请通过原话和录音核对重要结论。
 ]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.56-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14082996" type="application/octet-stream" sparkle:edSignature="dcw1gR0j53dMy5rUl8dSflR1Fqo2u3j1RL/kCqaSIUHGZM+nuaHVJK0W2Vo90ipwOxekA0vClI8ZiqjpUb62DA=="/>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.57-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14192589" type="application/octet-stream" sparkle:edSignature="g63XrlN/RQh9COqaIlLSVzRL1vBcs4zZ/tCojHhIdzXMYyWNAdRbXNx7VvV1E2e5HA76z7EtXQ5Cgd+RwcvCBA=="/>
         </item>
     </channel>
 </rss>
