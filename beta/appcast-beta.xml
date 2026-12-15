@@ -3,6 +3,32 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.60-beta.1</title>
+            <pubDate>Tue, 15 Dec 2026 21:55:11 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.60-beta.1</link>
+            <sparkle:version>265</sparkle:version>
+            <sparkle:shortVersionString>0.20.60-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.60-beta.1
+
+## 语音输入
+
+- 停止录音后，吉祥物在识别和 AI 整理期间保持居中，结束或取消后回到右侧。开启实时预览时，预览窗会显示循环进度条，每轮约 2.5 秒，实际完成后立即收起。
+- 更新「默认二 · 口语整理」。根据上下文区分接话和真实问题，合并重复表达，按条件分行，区分明确作废的方案和暂缓事项。保留自定义模板和模型选择。
+- 新增「保真精修 · 中英混说」模板，适合希望保留原句、术语和语气的听写。
+
+## 时光手记
+
+- 支持跨天按关键词查找录音原文，无需先生成报告。
+- 新增话题图谱预览，可按时间浏览所选时段的话题并打开详情。
+- 回听录音时可选择用本机 Cohere 生成字幕。字幕仅供回听，不会改写原文。
+
+不同模型对口述的整理效果会有差异，重要日期、数字和审批条件请核对原文。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.60-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14316282" type="application/octet-stream" sparkle:edSignature="u8uukreLSvpgtThllsvtHznFRn7TL2lbwuq5VMzfSjT0MsfLa1ww5wcYfdJjjJ3fOxneCRl7dxYE9CIcrA7DBA=="/>
+        </item>
+        <item>
             <title>0.20.59-beta.1</title>
             <pubDate>Tue, 15 Dec 2026 18:16:39 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.59-beta.1</link>
@@ -39,28 +65,6 @@
 - 故事措辞调整用于后续整理。工作记忆当前按音频来源区分录音，暂无本人身份识别。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.58-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14199755" type="application/octet-stream" sparkle:edSignature="Ndtbu9kz894lAMBgbe7vAdG1fqju1ChphDxGiOn/YmnEnLsOvS8mU3UZbYWMva7Jruio0+Uzfy2skG+BwR6dBQ=="/>
-        </item>
-        <item>
-            <title>0.20.57-beta.1</title>
-            <pubDate>Tue, 15 Dec 2026 14:37:48 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.57-beta.1</link>
-            <sparkle:version>262</sparkle:version>
-            <sparkle:shortVersionString>0.20.57-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.57-beta.1
-
-## 工作记忆
-
-- 在「过去 1 小时」里，整理时会参考同一件事前后的讨论。生成完整经过后，卡片会把起因、方案变化和最新进展放在一起。中途聊了别的事再接着说，卡片会标出分几次讨论。
-- 展开「查看依据」可以核对原话和回听录音。完整历史保留各次讨论的时间，查看长记录时按需展开细节。
-- 可以在工作记忆的「更多设置 → 故事模型」填写同一服务上的另一个模型名。原模型提取事实，故事模型负责关联、写作和复核。留空沿用当前模型。启用后可能增加推理时间和线上费用。
-
-## 试用提示
-
-设置只影响后续整理，不会批量改写历史。多件事频繁穿插时，同一件事仍可能被拆成多个话题。请通过原话和录音核对重要结论。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.57-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14192589" type="application/octet-stream" sparkle:edSignature="g63XrlN/RQh9COqaIlLSVzRL1vBcs4zZ/tCojHhIdzXMYyWNAdRbXNx7VvV1E2e5HA76z7EtXQ5Cgd+RwcvCBA=="/>
         </item>
     </channel>
 </rss>
