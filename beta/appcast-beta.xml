@@ -3,6 +3,25 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.59-beta.1</title>
+            <pubDate>Tue, 15 Dec 2026 18:16:39 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.59-beta.1</link>
+            <sparkle:version>264</sparkle:version>
+            <sparkle:shortVersionString>0.20.59-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.59-beta.1
+
+## 时光手记
+
+- 「工作记忆」更名为「时光手记」。双击桌面吉祥物直接打开手记首页，单击仍可唤起所有窗口。已有记录和设置继续使用。
+- 首页保留采集、音源与故事模型，录音参数收进「采集设置」。常用时间范围可以直接选择，更多选项在「其他时段」和「筛选与排序」中。
+- 话题目录与事件时间线共用排序，默认从最新往前看。分次讨论的事件优先显示最近四次进展，展开可以查看更早内容。
+- 从话题或原话回听时，播放器会尝试跳到引用附近。新录音使用本机 Whisper 转写且有匹配时间戳时，会提前约一秒播放。旧录音或缺少时间戳时，结合原文和声音分布估算，位置可能有偏差。找不到可靠引用时可以手动点击波形定位。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.59-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14219163" type="application/octet-stream" sparkle:edSignature="8IWnlHf9BQjto0B6I+CIQ53SScIdHQ+Vjbz0imFfX/gicYkSQC0kFCInW0Rex4yFnRRIMTp4hs2VxwYBG7TICA=="/>
+        </item>
+        <item>
             <title>0.20.58-beta.1</title>
             <pubDate>Tue, 15 Dec 2026 16:23:39 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.58-beta.1</link>
