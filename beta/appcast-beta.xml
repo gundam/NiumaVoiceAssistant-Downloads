@@ -3,6 +3,40 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.62-beta.1</title>
+            <pubDate>Wed, 16 Dec 2026 23:49:04 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.62-beta.1</link>
+            <sparkle:version>267</sparkle:version>
+            <sparkle:shortVersionString>0.20.62-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.62-beta.1
+
+## 说到一半，按 Esc 取消
+
+语音输入时，即使光标还在其他应用里，也可以按 Esc 取消本次录音、识别或 AI 整理。预览条会显示「Esc 取消」。长语音已经分段写入的文字会保留。
+
+从助手菜单打开「查看原文（最近 3 条）」，可以找回最近的听写，核对识别原文和 AI 整理结果。历史记录保存在本机，跟随自动清理设置。
+
+## 单击牛马，找回窗口
+
+- 单击悬浮助手，把已打开和最小化的牛马页面一起带回前台。没有打开的页面时进入设置。双击仍然打开时光手记。
+- 模型设置等新窗口在鼠标所在的屏幕居中打开。单击召回时保留已拖动的位置。
+- 常用窗口支持放大。会议字幕和文字编辑区随窗口扩大，语音文字工作台也可以一键放大和还原。
+
+## 让本机 AI 帮忙排障
+
+打开「设置 → AI 与模型 → 连接 AI」，可为 Codex、Claude Desktop、Claude Code、Cursor 或 VS Code 一键配置 MCP。也可以给 Codex 或 Claude Code 安装六个技能，用于检索手记、核对原文、整理日报、回顾会议、排障和调整润色。
+
+只需排障时，单独开启「只读诊断日志」即可。日志提供状态、耗时和错误类别，不含音频、转写正文、提示词或密钥。读取手记、修改提示词和切换润色需要另行授权。使用云端 AI 时，所查询的数据可能发送给相应服务。
+
+## 更新提示
+
+如正在录音，请先停止采集并等待保存完成，再安装更新。更新后请确认时光手记的录音状态。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.62-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14545190" type="application/octet-stream" sparkle:edSignature="/5ylr9nMPQc1h06DPrq28nT6AqiIWUADbhXHNesTclBnSuBrShulxSupnQS/2PO9m07A5PdJNEFyHE9wcnKZBg=="/>
+        </item>
+        <item>
             <title>0.20.61-beta.1</title>
             <pubDate>Wed, 16 Dec 2026 20:03:21 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.61-beta.1</link>
@@ -53,25 +87,6 @@
 不同模型对口述的整理效果会有差异，重要日期、数字和审批条件请核对原文。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.60-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14316282" type="application/octet-stream" sparkle:edSignature="u8uukreLSvpgtThllsvtHznFRn7TL2lbwuq5VMzfSjT0MsfLa1ww5wcYfdJjjJ3fOxneCRl7dxYE9CIcrA7DBA=="/>
-        </item>
-        <item>
-            <title>0.20.59-beta.1</title>
-            <pubDate>Tue, 15 Dec 2026 18:16:39 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.59-beta.1</link>
-            <sparkle:version>264</sparkle:version>
-            <sparkle:shortVersionString>0.20.59-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.59-beta.1
-
-## 时光手记
-
-- 「工作记忆」更名为「时光手记」。双击桌面吉祥物直接打开手记首页，单击仍可唤起所有窗口。已有记录和设置继续使用。
-- 首页保留采集、音源与故事模型，录音参数收进「采集设置」。常用时间范围可以直接选择，更多选项在「其他时段」和「筛选与排序」中。
-- 话题目录与事件时间线共用排序，默认从最新往前看。分次讨论的事件优先显示最近四次进展，展开可以查看更早内容。
-- 从话题或原话回听时，播放器会尝试跳到引用附近。新录音使用本机 Whisper 转写且有匹配时间戳时，会提前约一秒播放。旧录音或缺少时间戳时，结合原文和声音分布估算，位置可能有偏差。找不到可靠引用时可以手动点击波形定位。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.59-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14219163" type="application/octet-stream" sparkle:edSignature="8IWnlHf9BQjto0B6I+CIQ53SScIdHQ+Vjbz0imFfX/gicYkSQC0kFCInW0Rex4yFnRRIMTp4hs2VxwYBG7TICA=="/>
         </item>
     </channel>
 </rss>
