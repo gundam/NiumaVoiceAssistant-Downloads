@@ -3,6 +3,40 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.67-beta.1</title>
+            <pubDate>Fri, 18 Dec 2026 07:16:10 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.67-beta.1</link>
+            <sparkle:version>272</sparkle:version>
+            <sparkle:shortVersionString>0.20.67-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.67-beta.1
+
+## 用新版重新整理旧记录
+
+打开「时光手记 → 工作总结」，选好日期或时段，点日期栏里的「重新整理」。确认范围和转写条数后，牛马会用当前模型和提示词，从原文重新生成话题和故事。全部复核、保存成功后才更新结果，原文和录音会保留。升级本身不会批量重做历史。
+
+- 仅处理完整落在所选时段内的转写。独立会议、语音输入、隐藏、收藏和手工修改过的记录会跳过。
+- 如果只有录音还没有转写，可先到「按话题」或「按时间」点「整理这段时间」。
+- 使用线上模型时，相关文字会发给已配置的模型服务，可能产生费用。
+
+## 一天的事情，放在一起看
+
+「工作总结」新增「工作概览」，保留「按话题」和「按时间」。左侧选择会议、项目或日常杂事，右侧按原文展示背景、讨论、决定和待定问题。同一场会议的多个议题一起看，也能回到原文核对。话题详情去掉了由 AI 推断的状态标签。
+
+## 让自己的 AI 帮牛马接入外部 MCP
+
+在「设置 → AI 与模型 → 连接 AI」接好牛马的 MCP 或安装技能。复制外部 MCP 配置后，告诉自己的 AI「把我刚复制的 MCP 接到牛马」。牛马会在本机请你确认，连接测试通过后启用。只做接入无需开放手记读取权限。
+
+可在「工作概览」点「核对资料」，从已授权且提供相应工具的服务获取日程、会议纪要和项目资料。日程会与有记录的会议分开显示。「请 AI 深度整理」可让你自己的 AI 根据授权材料生成草稿，核对来源后再采用。
+
+## 安装提示
+
+适用于 Apple 芯片 Mac，需 macOS 15 或更高版本。正在录音时，请先停止采集并等保存完成，再安装更新。更新后请确认采集状态。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.67-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="15323839" type="application/octet-stream" sparkle:edSignature="rU/nd5xij9Vit8H9+DpLRPFBz90cCydexJXvMzXMfjibuLk7DSx9zPsH3V8O2NIgSIuLLVNtn5aty4zNumPGCw=="/>
+        </item>
+        <item>
             <title>0.20.62-beta.1</title>
             <pubDate>Wed, 16 Dec 2026 23:49:04 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.62-beta.1</link>
@@ -61,32 +95,6 @@
 采集状态会分别显示麦克风和系统声音的情况。退出应用前，建议先停止采集并等待保存完成，再安装更新。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.61-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14416950" type="application/octet-stream" sparkle:edSignature="Bqd16yFifLbPlw2SGZ+yMzk4DFrvU2m08+gJGuK/KqvwZ9FaAa7WDEVAZygTdZZQj4gih6L7tQRsiVFpRkPSAA=="/>
-        </item>
-        <item>
-            <title>0.20.60-beta.1</title>
-            <pubDate>Tue, 15 Dec 2026 21:55:11 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.60-beta.1</link>
-            <sparkle:version>265</sparkle:version>
-            <sparkle:shortVersionString>0.20.60-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.60-beta.1
-
-## 语音输入
-
-- 停止录音后，吉祥物在识别和 AI 整理期间保持居中，结束或取消后回到右侧。开启实时预览时，预览窗会显示循环进度条，每轮约 2.5 秒，实际完成后立即收起。
-- 更新「默认二 · 口语整理」。根据上下文区分接话和真实问题，合并重复表达，按条件分行，区分明确作废的方案和暂缓事项。保留自定义模板和模型选择。
-- 新增「保真精修 · 中英混说」模板，适合希望保留原句、术语和语气的听写。
-
-## 时光手记
-
-- 支持跨天按关键词查找录音原文，无需先生成报告。
-- 新增话题图谱预览，可按时间浏览所选时段的话题并打开详情。
-- 回听录音时可选择用本机 Cohere 生成字幕。字幕仅供回听，不会改写原文。
-
-不同模型对口述的整理效果会有差异，重要日期、数字和审批条件请核对原文。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.60-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="14316282" type="application/octet-stream" sparkle:edSignature="u8uukreLSvpgtThllsvtHznFRn7TL2lbwuq5VMzfSjT0MsfLa1ww5wcYfdJjjJ3fOxneCRl7dxYE9CIcrA7DBA=="/>
         </item>
     </channel>
 </rss>
