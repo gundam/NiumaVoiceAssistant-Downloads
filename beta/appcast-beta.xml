@@ -3,6 +3,32 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.72-beta.1</title>
+            <pubDate>Sat, 19 Dec 2026 00:27:54 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.72-beta.1</link>
+            <sparkle:version>277</sparkle:version>
+            <sparkle:shortVersionString>0.20.72-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.72-beta.1
+
+## 用自然语言找设置、改设置
+
+- 新增 `niuma-control` 技能、6 个 MCP 工具和牛马内置的「帮我设置」。可按日常说法查询 117 项功能与设置。
+- 支持组合调整听写停顿、审核框的收起时间等常用偏好。牛马会先展示变更，等你在本机确认，再核对结果。可撤销整次操作或其中一项。词库支持单条纠错。
+- 可预填线上模型和定时日报。日报草稿会显示下次运行时间、覆盖时段与通知条件。
+
+## 识别模型、输入目标和家庭服务器
+
+- **识别模型**支持查询这台 Mac 已安装的选项，在牛马确认后切换可回退的内置模型。下次录音或会议使用新选择。
+- **输入目标**可查询选项、切换和撤销。例如可以说「把输入目标改成审核后复制」。检查输入状态时无需输入测试文字。
+- **家庭服务器**支持查看识别位置和配置状态，预填 Whisper 地址、Ollama 地址和识别位置。配对密钥在牛马本机填写，地址变更后重新核对凭据。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。更新后，可在「设置 → AI 与模型 → 连接 AI 与 MCP」安装新版技能、按需授权并重新连接外部 AI。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.72-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="16998663" type="application/octet-stream" sparkle:edSignature="B9Urg4Honr1LdZil92FxJsAftaVxKTQ5UfNlA1i+uiVrhlL216klZDi0p1usvHSqEBx+1Klv1kQCAt8dpsCMDA=="/>
+        </item>
+        <item>
             <title>0.20.71-beta.1</title>
             <pubDate>Fri, 18 Dec 2026 14:52:18 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.71-beta.1</link>
@@ -61,36 +87,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。正在录音时，请先停止采集并等待保存完成。更新后请确认采集状态。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.70-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="16292006" type="application/octet-stream" sparkle:edSignature="zfOm2gs2Nb4MhZYjdhNwN6rOrjgeFdD6engVEH9Nmly71OSoPyljGqyiMnNshXQnxYcFOKWr6PmH51fybHTaAw=="/>
-        </item>
-        <item>
-            <title>0.20.69-beta.1</title>
-            <pubDate>Fri, 18 Dec 2026 10:42:58 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.69-beta.1</link>
-            <sparkle:version>274</sparkle:version>
-            <sparkle:shortVersionString>0.20.69-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.69-beta.1
-
-## 按服务配置外部 MCP
-
-在「设置 → AI 与模型 → 连接 AI 与 MCP → 管理外部工具」中，选择已有服务或点「新建」，展开「连接参数」。普通服务仍可直接填入网址、测试并保存。
-
-- 企业登录支持自定义 OAuth 权限 Scope 和公共客户端 ID。多项权限用空格分隔。留空时，牛马会根据服务返回的信息自动选择。
-- 点「添加参数」即可按需增加地址参数、请求头或登录参数。例如，企业租户可以填在地址参数里，项目标识可以填在请求头里。请按服务文档选择发送位置。
-- 已保存的参数值默认隐藏。更改连接参数后，请先测试再保存。取消授权或测试失败会保留原配置。服务拒绝权限范围时，牛马会提示核对 Scope。
-
-## 让 AI 帮忙接入
-
-可以复制带有权限和参数的 JSON 或单项 Codex TOML 配置，让已连接牛马的 AI 发起接入。也可只复制网址，让 AI 补充你指定的公开参数。在牛马中核对服务和权限，再到浏览器完成登录。
-
-请勿将密钥粘贴到聊天或登录参数中。登录参数会出现在浏览器网址里。连接参数与凭据保存在本机钥匙串。
-
-## 安装提示
-
-适用于 Apple 芯片 Mac，需 macOS 15 或更高版本。正在录音时，请先停止采集并等待保存完成。更新后请确认采集状态。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.69-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="15743230" type="application/octet-stream" sparkle:edSignature="aXwBVRqmD0PxgnXtYfJF3++M5uEVleGjKv7J35mzU26l+Mus7sqPhh/gMEH1d8SsC3x3bQfYPtNApApXvP3nAw=="/>
         </item>
     </channel>
 </rss>
