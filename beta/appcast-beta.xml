@@ -3,6 +3,37 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.73-beta.1</title>
+            <pubDate>Mon, 21 Dec 2026 07:02:42 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.73-beta.1</link>
+            <sparkle:version>278</sparkle:version>
+            <sparkle:shortVersionString>0.20.73-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.73-beta.1
+
+## 录音提示更简洁
+
+- 听写、会议或时光手记采集音频时，菜单栏图标以两秒为周期柔和闪黄。采集全部停止后，图标恢复黑色。
+- 移除右下角悬浮形象上的红色「录音中」标签。将鼠标移到菜单栏图标上，仍可查看采集状态。macOS 自带的隐私指示灯保持不变。
+
+## 听写可以参考当前话题
+
+- 新增可选的「窗口话题识别（OCR）」，可测试当前窗口能识别出哪些话题词。改进多显示器和切换窗口时的定位。
+- 接入 Agent Brain 后，可单独授权「用近期话题辅助听写整理」。每次最多把近 7 天内匹配的两个话题名随听写交给当前 AI 整理模型，不附历史原文。使用在线模型时，匹配的话题名也会发送给该服务。
+
+## 时光手记回放、字幕与校对
+
+- 回放时可跟随字幕查看当前句，按说话人阅读对话。可选下载分人模型，在本机区分同一段录音里的说话人。
+- 支持逐句修正、撤销和对照原文。使用 AI 纠错时会向当前整理模型发送该段转写文字，保留原始转写。
+- 可以保留重要录音、另存 WAV 文件。查看跨话题的来源录音时，可以区分引用原句和上下文。
+- 优化大量历史记录的搜索和筛选，改进整理任务排队、进度估算和回放准备。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。已使用体验版的用户可在应用内检查更新。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.73-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="17891660" type="application/octet-stream" sparkle:edSignature="kODCWS6To/mIp/8U3mVKLCiS3ZKY1SYo4hLj4Vs8YahdglchOwK8DfjJY7B9QZuKHlLbTCF3/LdTSo1dLYoYDA=="/>
+        </item>
+        <item>
             <title>0.20.72-beta.1</title>
             <pubDate>Sat, 19 Dec 2026 00:27:54 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.72-beta.1</link>
@@ -56,37 +87,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。正在录音时，请先停止录音并等保存完成。更新后请确认采集状态。之前已经停止的概览，可回到对应日期点「AI 整理概览」重新发起。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.71-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="16294892" type="application/octet-stream" sparkle:edSignature="Uz2GFzqJTz8nxU2l5kBU4ih5FBC79WaLB+I8F+QsuKG1mDeqXnfa1iO48INvxvaMX8ZO8yQ8ETqHztCpj/FCCw=="/>
-        </item>
-        <item>
-            <title>0.20.70-beta.1</title>
-            <pubDate>Fri, 18 Dec 2026 13:55:10 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.70-beta.1</link>
-            <sparkle:version>275</sparkle:version>
-            <sparkle:shortVersionString>0.20.70-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.70-beta.1
-
-## 用自己的记录调好 AI 的写法
-
-在「时光手记」选好日期，打开「设置 → 整理与模型 → 用我的记录优化提示词」。也可以从「工作概览 → 更多」进入。
-
-1. 选择工作概览、话题故事或日报，勾选 1 至 3 条记录。没有旧稿时，可以直接选原始转写。长录音支持按关键词找出相关片段。
-2. 说说你想怎么改，例如「同一件事放在一起，先说进展，最后写还没定的事」。核对选段和模型后，点「用我的 AI 试写」。
-3. 对照原话、旧稿和试写结果。如果最后一条来自不同录音，牛马会留着它单独验证新写法。提示词还可以手动改，改完再试一次。
-4. 满意后点「采用这版」，下次整理生效。已有手记和旧稿保持原样，关闭窗口前可以撤销。
-
-## 也可以交给 Codex 或 Claude Code
-
-更新牛马技能后，在试写窗口展开「用 Codex 等外部 AI」。复制的指令包含你的要求、时段和所选编号，不含原话和旧稿。已获手记读取权限的 AI 可以按编号取样。任一选段失效时，需要重新选择。外部 AI 写回偏好需另有写入权限。
-
-在牛马里直接试写无需开放外部 AI 读取权限。使用线上模型时，所选文字、要求和当前偏好会发给该服务，不发送音频。保存前请检查提示词中是否有不想长期保留的私人细节。
-
-## 安装提示
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。正在录音时，请先停止采集并等待保存完成。更新后请确认采集状态。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.70-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="16292006" type="application/octet-stream" sparkle:edSignature="zfOm2gs2Nb4MhZYjdhNwN6rOrjgeFdD6engVEH9Nmly71OSoPyljGqyiMnNshXQnxYcFOKWr6PmH51fybHTaAw=="/>
         </item>
     </channel>
 </rss>
