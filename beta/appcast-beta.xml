@@ -3,6 +3,30 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.74-beta.1</title>
+            <pubDate>Mon, 21 Dec 2026 08:25:48 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.74-beta.1</link>
+            <sparkle:version>279</sparkle:version>
+            <sparkle:shortVersionString>0.20.74-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.74-beta.1
+
+## 单人会议可以直接标为「我」
+
+- 会议音源选「麦克风」，勾选「下次会议只有我（仅麦克风）」。这一次会议的全部发言都会标为「我」，无需下载说话人模型。如果还有其他人发言，请关闭此选项。
+- 多人会议开启「按说话人分段」后，按正式转写中首次出现的顺序从「说话人 1」开始编号。编号只在本次会议内有效，模型仍可能把同一个声音分成多组。
+- 时光手记中可点说话人旁的箭头，把单句改成「我」，也可恢复自动判断。这个标记由你确认，不会保存个人声纹。
+
+## 说话人模型怎么下载
+
+开启「按说话人分段」后开始会议，或在时光手记中打开保留原音的录音，选择「区分说话人」→「下载并区分」。两处共用约 100 MB 的模型，在本机区分声音。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。已有体验版用户可在应用内检查更新。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.74-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="17940110" type="application/octet-stream" sparkle:edSignature="cdPklITrfB9r86SDtzE3n1ChGjBKLSdt8wXoC7BFfjHEY1oVmsPaA0546DJ3eprRj2H8rZy9UNZ/J23c+D2rAA=="/>
+        </item>
+        <item>
             <title>0.20.73-beta.1</title>
             <pubDate>Mon, 21 Dec 2026 07:02:42 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.73-beta.1</link>
@@ -58,35 +82,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。更新后，可在「设置 → AI 与模型 → 连接 AI 与 MCP」安装新版技能、按需授权并重新连接外部 AI。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.72-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="16998663" type="application/octet-stream" sparkle:edSignature="B9Urg4Honr1LdZil92FxJsAftaVxKTQ5UfNlA1i+uiVrhlL216klZDi0p1usvHSqEBx+1Klv1kQCAt8dpsCMDA=="/>
-        </item>
-        <item>
-            <title>0.20.71-beta.1</title>
-            <pubDate>Fri, 18 Dec 2026 14:52:18 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.71-beta.1</link>
-            <sparkle:version>276</sparkle:version>
-            <sparkle:shortVersionString>0.20.71-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.71-beta.1
-
-## 工作概览在语音输入后自动继续
-
-修复了整理工作概览时开始语音输入，界面突然显示“整理已停止”的问题。现在可以一边等概览，一边继续听写。
-
-- 语音输入结束、电脑唤醒或转写模型重新就绪后，牛马会核对原文和整理模型，再继续同一次整理。优先复用已经返回的分段结果。
-- 日程核对结束时如果正在听写，概览会等待听写结束。后台刷新不会把正在整理的范围切到其他时段。
-- 点「停止整理」、关闭手记窗口或切换到其他日期，旧任务会停止。原文被删除或整理模型改变时，不会用旧任务的结果覆盖原稿。
-- 诊断日志会区分暂停、恢复、时段变化和请求中断。已连接 Codex 或 Claude Code 的用户可在牛马中更新诊断技能，方便自己的 AI 排查。
-
-## 可选的按住说话
-
-开启「按住说话（⌃⌥V）」后，按住快捷键说话，松开结束。轻按仍可开始或结束录音。默认保持原有操作方式。
-
-## 安装提示
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。正在录音时，请先停止录音并等保存完成。更新后请确认采集状态。之前已经停止的概览，可回到对应日期点「AI 整理概览」重新发起。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.71-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="16294892" type="application/octet-stream" sparkle:edSignature="Uz2GFzqJTz8nxU2l5kBU4ih5FBC79WaLB+I8F+QsuKG1mDeqXnfa1iO48INvxvaMX8ZO8yQ8ETqHztCpj/FCCw=="/>
         </item>
     </channel>
 </rss>
