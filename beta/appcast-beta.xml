@@ -3,6 +3,30 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.77-beta.1</title>
+            <pubDate>Mon, 21 Dec 2026 11:04:11 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.77-beta.1</link>
+            <sparkle:version>282</sparkle:version>
+            <sparkle:shortVersionString>0.20.77-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.77-beta.1
+
+## 改进系统共享授权下的 OCR 取图
+
+手动 OCR 测试、听写和时光手记智能截图改用系统共享选择器对应的 SCStream。每次请求只取首个完整画面，保留窗口顶部裁剪与焦点检查。若取图超时或系统拒绝，会提示原因。手动 OCR 识别失败、智能截图生成 JPG 或写入失败时会分别提示，并在有系统错误码时显示编号。
+
+## 如何验证
+
+在「设置 → 语音与输入 → 窗口话题识别（OCR）」选择「整个显示器 · 自动跟随焦点」，通过系统选择器确认共享。点击「测试 OCR · 4 秒」，切换到普通浏览器窗口并保持前台，稍后返回查看结果。
+
+手动测试不会保存图片。要检查说话时的截图，请开启时光手记麦克风记录和本次共享的智能截图，切回目标窗口连续说几秒，再点「打开截图文件夹」查看。工作设备仍受单位共享策略限制。
+
+适用于 Apple 芯片 Mac，系统要求 macOS 15 或更高版本。窗口共享与智能截图需要 macOS 15.2 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.77-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18019285" type="application/octet-stream" sparkle:edSignature="qoWVkNDdZr++p1u++KsNUWFa3d/0qd0PpaU3FRQyaSw0ZFaLeGjU5FArrjUpAOkWDkiLlxxKgil5PItNtaYhDg=="/>
+        </item>
+        <item>
             <title>0.20.76-beta.1</title>
             <pubDate>Mon, 21 Dec 2026 09:48:36 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.76-beta.1</link>
@@ -47,30 +71,6 @@
 适用于 Apple 芯片 Mac，系统要求 macOS 15 或更高版本。已有体验版用户可在应用内检查更新。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.75-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="17998571" type="application/octet-stream" sparkle:edSignature="3KRGZmGHqxs8KoAUeKjTGyJ49MOlStPbRl48udabovxeaB4v2KEv+evYSse/VABMt21f6UhRfFppF7RnCsMwCA=="/>
-        </item>
-        <item>
-            <title>0.20.74-beta.1</title>
-            <pubDate>Mon, 21 Dec 2026 08:25:48 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.74-beta.1</link>
-            <sparkle:version>279</sparkle:version>
-            <sparkle:shortVersionString>0.20.74-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.74-beta.1
-
-## 单人会议可以直接标为「我」
-
-- 会议音源选「麦克风」，勾选「下次会议只有我（仅麦克风）」。这一次会议的全部发言都会标为「我」，无需下载说话人模型。如果还有其他人发言，请关闭此选项。
-- 多人会议开启「按说话人分段」后，按正式转写中首次出现的顺序从「说话人 1」开始编号。编号只在本次会议内有效，模型仍可能把同一个声音分成多组。
-- 时光手记中可点说话人旁的箭头，把单句改成「我」，也可恢复自动判断。这个标记由你确认，不会保存个人声纹。
-
-## 说话人模型怎么下载
-
-开启「按说话人分段」后开始会议，或在时光手记中打开保留原音的录音，选择「区分说话人」→「下载并区分」。两处共用约 100 MB 的模型，在本机区分声音。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。已有体验版用户可在应用内检查更新。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.74-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="17940110" type="application/octet-stream" sparkle:edSignature="cdPklITrfB9r86SDtzE3n1ChGjBKLSdt8wXoC7BFfjHEY1oVmsPaA0546DJ3eprRj2H8rZy9UNZ/J23c+D2rAA=="/>
         </item>
     </channel>
 </rss>
