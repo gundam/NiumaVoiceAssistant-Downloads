@@ -3,6 +3,36 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.81-beta.1</title>
+            <pubDate>Tue, 22 Dec 2026 06:34:24 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.81-beta.1</link>
+            <sparkle:version>286</sparkle:version>
+            <sparkle:shortVersionString>0.20.81-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.81-beta.1
+
+## 打开报表，先看这半天或一天做了什么
+
+半日报和日报先给出核心摘要，再按重要程度列出工作进展。围绕同一件事的多次讨论会合并，重点数量由实际内容决定。首次 AI 整理时就会提取工作重点，之后生成报表可复用已核对的结果。旧记录或改过的转写会按需补提。
+
+## 用会议、邮件和工作消息核对进展
+
+在「连接 AI 与 MCP」接入服务后，打开「报表设置 → MCP 资料…」，逐个授权兼容的服务。牛马会用时间和项目线索匹配会议、邮件、工作消息与内部文档。点「依据」可以对照语音引文和相关摘录。没有配置 MCP 或服务暂时不可用时，仍可用已有语音生成报表。
+
+开启前请确认资料使用权限。获准的服务会收到查询所需的项目词、时间范围或会议编号。工作重点、必要引文和匹配的资料摘录会交给当前配置的 AI 模型处理。
+
+## 边看边回听
+
+半日报和日报正文上方可以按小时选择仍保留的录音，拖动进度、连续播放并对照转写。不同报表可以分别排队，缺少部分转写时先用已有内容生成，有新转写后自动补充。
+
+历史录音按保留和空间设置在后台清理，失败后自动重试。后台清理会跳过正在写入、尚待转写和转写失败的录音。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.81-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18930546" type="application/octet-stream" sparkle:edSignature="pejYKZZ5iAeElHVJasgYqCwJT+uTI5ZI7UE8dFB1TxOE7F4I4VDeQdCED6jY4aAZTu5nsAWHbLPVLMgebbFcBw=="/>
+        </item>
+        <item>
             <title>0.20.80-beta.1</title>
             <pubDate>Mon, 21 Dec 2026 17:55:19 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.80-beta.1</link>
@@ -47,34 +77,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.79-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18066108" type="application/octet-stream" sparkle:edSignature="nQjG0bbYGQTD4Ep7/BQtgpq1yNH/t/geN4viA5IWg9eMNhn2y0i9yLrNRwlVm/HJOW9xwHN4vyo6N3wfFtQbDw=="/>
-        </item>
-        <item>
-            <title>0.20.78-beta.1</title>
-            <pubDate>Mon, 21 Dec 2026 13:32:35 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.78-beta.1</link>
-            <sparkle:version>283</sparkle:version>
-            <sparkle:shortVersionString>0.20.78-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.78-beta.1
-
-## 时光手记支持快捷键听写截图
-
-在「设置 → 语音与输入 → 窗口话题识别（OCR）」选择共享目标并开启智能截图，同时开启时光手记的麦克风记录。快捷键听写开始时会截取一次画面，输入成功存入手记后才保存图片。取消或识别失败会丢弃截图。关闭 AI 润色也能使用。可在「工作概览 → 语音输入」或「打开截图文件夹」回看。
-
-## 完整画面、多屏与 App 排除名单
-
-智能截图现在会保存所选窗口或显示器的完整画面，可能包含通知和其他窗口。多屏用户可以先点「添加显示器」逐块授权，再开启智能截图。每块屏幕分别保存 JPG，文件名含时间和屏号。图片仅存本机，7 天后清理。普通听写用于润色的 OCR 仍只读取窗口顶部。
-
-点「不截图的 App」可勾选 Teams 等应用，也可从「应用程序」添加。自定义名单初始为空，原有内置保护继续生效。整屏截图检测到排除窗口时会跳过所在屏幕。名单也适用于听写取词和手动 OCR 测试。
-
-## 删除误分类话题
-
-在「按话题」点标题旁的垃圾桶，确认后从整理结果移除所选时段的该话题。可点「撤销删除」恢复。原始录音、转写、截图和收藏会保留。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。窗口共享和智能截图需要 macOS 15.2 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.78-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18065665" type="application/octet-stream" sparkle:edSignature="GCglLCIZhvwkIsc7aoHFOPEYbTZzeYS+E6fsw3/xsoygXPUFvkGRLv3q6EU4BoFCMuofGjyJjRsAEtyN3e8QCw=="/>
         </item>
     </channel>
 </rss>
