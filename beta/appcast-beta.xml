@@ -3,6 +3,24 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.79-beta.1</title>
+            <pubDate>Mon, 21 Dec 2026 13:48:30 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.79-beta.1</link>
+            <sparkle:version>284</sparkle:version>
+            <sparkle:shortVersionString>0.20.79-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.79-beta.1
+
+## 修复「检查更新」有时要点两次的问题
+
+切换正式版和体验版时，选择一次即可打开更新检查窗口。如果牛马正在后台检查更新，会记住你最后选择的通道，等后台检查结束后自动继续。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.79-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18066108" type="application/octet-stream" sparkle:edSignature="nQjG0bbYGQTD4Ep7/BQtgpq1yNH/t/geN4viA5IWg9eMNhn2y0i9yLrNRwlVm/HJOW9xwHN4vyo6N3wfFtQbDw=="/>
+        </item>
+        <item>
             <title>0.20.78-beta.1</title>
             <pubDate>Mon, 21 Dec 2026 13:32:35 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.78-beta.1</link>
@@ -53,28 +71,6 @@
 适用于 Apple 芯片 Mac，系统要求 macOS 15 或更高版本。窗口共享与智能截图需要 macOS 15.2 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.77-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18019285" type="application/octet-stream" sparkle:edSignature="qoWVkNDdZr++p1u++KsNUWFa3d/0qd0PpaU3FRQyaSw0ZFaLeGjU5FArrjUpAOkWDkiLlxxKgil5PItNtaYhDg=="/>
-        </item>
-        <item>
-            <title>0.20.76-beta.1</title>
-            <pubDate>Mon, 21 Dec 2026 09:48:36 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.76-beta.1</link>
-            <sparkle:version>281</sparkle:version>
-            <sparkle:shortVersionString>0.20.76-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.76-beta.1
-
-## 在 Finder 里核对截图时间
-
-进入「设置 → 语音与输入 → 窗口话题识别（OCR）」，点击「清空截图」旁的「打开截图文件夹」。文件名包含本地日期和触发时间，精确到秒。在 Finder 里选中 JPG，按空格就能预览。
-
-首次打开会为已有的时光手记截图生成预览，之后新截图也会出现在这里。要删除原图和识别文字，请在「按话题」详情中删除，或在 OCR 设置中清空。仅删除 Finder 里的预览，重新打开文件夹时还会生成。
-
-如果文件夹为空，请确认已选择共享目标、允许本次共享期间智能截图，并开启时光手记麦克风记录。检测到持续人声并保存成功后，OCR 设置会显示触发时间和「已保存窗口顶部」。
-
-适用于 Apple 芯片 Mac，系统要求 macOS 15 或更高版本。智能截图需要 macOS 15.2 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.76-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18004319" type="application/octet-stream" sparkle:edSignature="MzSgctSX7DocmWquR3stCOEOslaNWzNxHKZEzxDIiVnwNDmacK/HyUIfQlIJR/ZCJhl0k+6NEMENp1SiZ/IBBg=="/>
         </item>
     </channel>
 </rss>
