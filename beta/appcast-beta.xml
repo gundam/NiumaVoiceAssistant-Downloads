@@ -3,6 +3,34 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.80-beta.1</title>
+            <pubDate>Mon, 21 Dec 2026 17:55:19 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.80-beta.1</link>
+            <sparkle:version>285</sparkle:version>
+            <sparkle:shortVersionString>0.20.80-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.80-beta.1
+
+## 在时光手记里看工作报表
+
+在时间栏下方点「＋ 报表」，或从「自定义」选择「存为常驻报表」。可以给半日报、日报、周报和自选时段起名字，保存后直接点按钮查看。左边选分类，右边看进展、会议、已解决的问题和下一步。排队时也能看到本次实际统计的起止时间。
+
+## 按自己的节奏刷新
+
+每份报表可以分别设置自动生成、刷新频率、队列优先级和提示词。自动生成默认关闭，开启后需要运行应用并启用时光手记。滚动稿在本次运行期间保留，自动刷新会复用已核对且没有变化的记录。手动生成和到点定稿会在本机保存 HTML 文件。
+
+## 每条总结都能核对依据
+
+点击事项旁的「依据」查看记录时间和原文引文。有对应话题时可在弹窗中展开查看。相同事项合并后仍保留多条引文。部分引文核对失败时会保留可核对的事项，标明遗漏数量。若所有事项都无法核对，会保留原有报表。
+
+报表使用当前整理模型处理所选时段的手记和会议转写。使用线上模型时，相关文字会发送至所配置的服务。分享存档前请检查其中的原文引文。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.80-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18402229" type="application/octet-stream" sparkle:edSignature="I+iu1qOCBV/bfNsJpmg3uB9hzcicbp2QsaoYz0iEIKlGB55Zq4P/tGUf1CEBctwj+pKpsMmsjeHTehid//bBBQ=="/>
+        </item>
+        <item>
             <title>0.20.79-beta.1</title>
             <pubDate>Mon, 21 Dec 2026 13:48:30 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.79-beta.1</link>
@@ -47,30 +75,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。窗口共享和智能截图需要 macOS 15.2 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.78-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18065665" type="application/octet-stream" sparkle:edSignature="GCglLCIZhvwkIsc7aoHFOPEYbTZzeYS+E6fsw3/xsoygXPUFvkGRLv3q6EU4BoFCMuofGjyJjRsAEtyN3e8QCw=="/>
-        </item>
-        <item>
-            <title>0.20.77-beta.1</title>
-            <pubDate>Mon, 21 Dec 2026 11:04:11 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.77-beta.1</link>
-            <sparkle:version>282</sparkle:version>
-            <sparkle:shortVersionString>0.20.77-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.77-beta.1
-
-## 改进系统共享授权下的 OCR 取图
-
-手动 OCR 测试、听写和时光手记智能截图改用系统共享选择器对应的 SCStream。每次请求只取首个完整画面，保留窗口顶部裁剪与焦点检查。若取图超时或系统拒绝，会提示原因。手动 OCR 识别失败、智能截图生成 JPG 或写入失败时会分别提示，并在有系统错误码时显示编号。
-
-## 如何验证
-
-在「设置 → 语音与输入 → 窗口话题识别（OCR）」选择「整个显示器 · 自动跟随焦点」，通过系统选择器确认共享。点击「测试 OCR · 4 秒」，切换到普通浏览器窗口并保持前台，稍后返回查看结果。
-
-手动测试不会保存图片。要检查说话时的截图，请开启时光手记麦克风记录和本次共享的智能截图，切回目标窗口连续说几秒，再点「打开截图文件夹」查看。工作设备仍受单位共享策略限制。
-
-适用于 Apple 芯片 Mac，系统要求 macOS 15 或更高版本。窗口共享与智能截图需要 macOS 15.2 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.77-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18019285" type="application/octet-stream" sparkle:edSignature="qoWVkNDdZr++p1u++KsNUWFa3d/0qd0PpaU3FRQyaSw0ZFaLeGjU5FArrjUpAOkWDkiLlxxKgil5PItNtaYhDg=="/>
         </item>
     </channel>
 </rss>
