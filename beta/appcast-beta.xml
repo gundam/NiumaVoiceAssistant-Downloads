@@ -3,6 +3,30 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.75-beta.1</title>
+            <pubDate>Mon, 21 Dec 2026 09:29:38 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.75-beta.1</link>
+            <sparkle:version>280</sparkle:version>
+            <sparkle:shortVersionString>0.20.75-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.75-beta.1
+
+## 工作概览回听
+
+修复了本地工作概览丢失原句位置的问题。同一段录音分属多个话题时，打开概览里的具体事项，可以看到对应的字幕和波形范围。保留了时间标记的录音会随播放高亮当前句。没有可靠时间标记时，原话范围仍为估算。
+
+## 时光手记智能截图
+
+在「设置 → 语音与输入 → 窗口话题识别（OCR）」中选择共享目标，再单独开启「时光手记 · 说话时智能截图」。此功能默认关闭，需要 macOS 15.2 或更高版本。
+
+记录麦克风时，检测到持续人声后可自动截取窗口顶部，在「按话题」详情里回看。附近的人声或音箱里的对话也可能触发。截图保存在本机，最多保留 7 天，可按话题删除或在设置里全部清除。
+
+适用于 Apple 芯片 Mac，系统要求 macOS 15 或更高版本。已有体验版用户可在应用内检查更新。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.75-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="17998571" type="application/octet-stream" sparkle:edSignature="3KRGZmGHqxs8KoAUeKjTGyJ49MOlStPbRl48udabovxeaB4v2KEv+evYSse/VABMt21f6UhRfFppF7RnCsMwCA=="/>
+        </item>
+        <item>
             <title>0.20.74-beta.1</title>
             <pubDate>Mon, 21 Dec 2026 08:25:48 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.74-beta.1</link>
@@ -56,32 +80,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。已使用体验版的用户可在应用内检查更新。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.73-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="17891660" type="application/octet-stream" sparkle:edSignature="kODCWS6To/mIp/8U3mVKLCiS3ZKY1SYo4hLj4Vs8YahdglchOwK8DfjJY7B9QZuKHlLbTCF3/LdTSo1dLYoYDA=="/>
-        </item>
-        <item>
-            <title>0.20.72-beta.1</title>
-            <pubDate>Sat, 19 Dec 2026 00:27:54 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.72-beta.1</link>
-            <sparkle:version>277</sparkle:version>
-            <sparkle:shortVersionString>0.20.72-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.72-beta.1
-
-## 用自然语言找设置、改设置
-
-- 新增 `niuma-control` 技能、6 个 MCP 工具和牛马内置的「帮我设置」。可按日常说法查询 117 项功能与设置。
-- 支持组合调整听写停顿、审核框的收起时间等常用偏好。牛马会先展示变更，等你在本机确认，再核对结果。可撤销整次操作或其中一项。词库支持单条纠错。
-- 可预填线上模型和定时日报。日报草稿会显示下次运行时间、覆盖时段与通知条件。
-
-## 识别模型、输入目标和家庭服务器
-
-- **识别模型**支持查询这台 Mac 已安装的选项，在牛马确认后切换可回退的内置模型。下次录音或会议使用新选择。
-- **输入目标**可查询选项、切换和撤销。例如可以说「把输入目标改成审核后复制」。检查输入状态时无需输入测试文字。
-- **家庭服务器**支持查看识别位置和配置状态，预填 Whisper 地址、Ollama 地址和识别位置。配对密钥在牛马本机填写，地址变更后重新核对凭据。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。更新后，可在「设置 → AI 与模型 → 连接 AI 与 MCP」安装新版技能、按需授权并重新连接外部 AI。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.72-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="16998663" type="application/octet-stream" sparkle:edSignature="B9Urg4Honr1LdZil92FxJsAftaVxKTQ5UfNlA1i+uiVrhlL216klZDi0p1usvHSqEBx+1Klv1kQCAt8dpsCMDA=="/>
         </item>
     </channel>
 </rss>
