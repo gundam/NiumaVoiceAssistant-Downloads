@@ -3,6 +3,30 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.83-beta.1</title>
+            <pubDate>Tue, 22 Dec 2026 09:41:16 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.83-beta.1</link>
+            <sparkle:version>288</sparkle:version>
+            <sparkle:shortVersionString>0.20.83-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.83-beta.1
+
+## 时光手记的长报表可以分段重试
+
+修复生成半日报、日报时，线上 AI 回复达到长度上限可能导致整份报表失败的问题。
+
+- 提取工作重点时，默认输出上限从 2,048 提高到 4,096 Token。手动设置的上限仍然有效。
+- 如果回复仍被截断，应用会尝试拆分原文或减少每批筛选的事项，保留引文在原文中的位置。
+- 如果核心摘要重试后仍然超长，应用会用已核对的重点作为摘要，保留工作明细。
+
+之前生成失败的报表，更新后可以选择原来的日期和时段，点击「立即生成」。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.83-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18979907" type="application/octet-stream" sparkle:edSignature="xMwrBb4fPIXa7uTpez/yrdAvqold5SXS2s+EAQOWeFOraH9cjoJy7A7Ny7s3nROHkdcRcC9dbxofuG9lT/tgAg=="/>
+        </item>
+        <item>
             <title>0.20.82-beta.1</title>
             <pubDate>Tue, 22 Dec 2026 08:39:55 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.82-beta.1</link>
@@ -57,34 +81,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.81-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18930546" type="application/octet-stream" sparkle:edSignature="pejYKZZ5iAeElHVJasgYqCwJT+uTI5ZI7UE8dFB1TxOE7F4I4VDeQdCED6jY4aAZTu5nsAWHbLPVLMgebbFcBw=="/>
-        </item>
-        <item>
-            <title>0.20.80-beta.1</title>
-            <pubDate>Mon, 21 Dec 2026 17:55:19 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.80-beta.1</link>
-            <sparkle:version>285</sparkle:version>
-            <sparkle:shortVersionString>0.20.80-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.80-beta.1
-
-## 在时光手记里看工作报表
-
-在时间栏下方点「＋ 报表」，或从「自定义」选择「存为常驻报表」。可以给半日报、日报、周报和自选时段起名字，保存后直接点按钮查看。左边选分类，右边看进展、会议、已解决的问题和下一步。排队时也能看到本次实际统计的起止时间。
-
-## 按自己的节奏刷新
-
-每份报表可以分别设置自动生成、刷新频率、队列优先级和提示词。自动生成默认关闭，开启后需要运行应用并启用时光手记。滚动稿在本次运行期间保留，自动刷新会复用已核对且没有变化的记录。手动生成和到点定稿会在本机保存 HTML 文件。
-
-## 每条总结都能核对依据
-
-点击事项旁的「依据」查看记录时间和原文引文。有对应话题时可在弹窗中展开查看。相同事项合并后仍保留多条引文。部分引文核对失败时会保留可核对的事项，标明遗漏数量。若所有事项都无法核对，会保留原有报表。
-
-报表使用当前整理模型处理所选时段的手记和会议转写。使用线上模型时，相关文字会发送至所配置的服务。分享存档前请检查其中的原文引文。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.80-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="18402229" type="application/octet-stream" sparkle:edSignature="I+iu1qOCBV/bfNsJpmg3uB9hzcicbp2QsaoYz0iEIKlGB55Zq4P/tGUf1CEBctwj+pKpsMmsjeHTehid//bBBQ=="/>
         </item>
     </channel>
 </rss>
