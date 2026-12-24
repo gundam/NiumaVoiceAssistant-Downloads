@@ -3,6 +3,31 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.93-beta.1</title>
+            <pubDate>Thu, 24 Dec 2026 17:02:28 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.93-beta.1</link>
+            <sparkle:version>298</sparkle:version>
+            <sparkle:shortVersionString>0.20.93-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.93-beta.1
+
+## 选中错词，记住正确写法
+
+- 在话题总结里选中错词，点「纠正选词」，或在字幕里选中文字后右键纠正。可以从词典选择正确写法，也可以输入新词。
+- 后续听写、时光手记和会议转写会在本机应用已记住的纠错规则。历史原文保留。单字规则可能影响其他词，建议优先选择完整词语。
+
+## 分开管理和分享词典
+
+- 在词典里一次导入多份 JSON 文件。每份词典可以单独查看、启用、停用和移除，点「保存设置」后生效。移除不会删除原文件。
+- 同一错词有不同写法时，优先使用本机规则，再按导入顺序采用已启用的规则。旧版已经合并的词条保留在「我的词典」中。
+- 可以导出当前词典，也可以只导出选中的完整行。文件包含对应行的所有别名和正确写法，不含录音或转写正文。分享前请检查人名和内部用词。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.93-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20197992" type="application/octet-stream" sparkle:edSignature="qMH8/YDp9E+6pjapi6vYxy0zp0Th8Jt+oSq0p6uYxDTEcVMIM524L133YIh81T51eR57oefDVLeUBKGK5pxbBw=="/>
+        </item>
+        <item>
             <title>0.20.92-beta.1</title>
             <pubDate>Thu, 24 Dec 2026 13:10:48 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.92-beta.1</link>
@@ -45,35 +70,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.91-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20094739" type="application/octet-stream" sparkle:edSignature="eGxhDWm58zjb2/aZiyZr3r5IYATVdfWu9epSR2McOaQAC2KS9BmXTZxQrpLZ549inegWXfFndVlA8onxU3IvAw=="/>
-        </item>
-        <item>
-            <title>0.20.90-beta.1</title>
-            <pubDate>Thu, 24 Dec 2026 09:07:11 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.90-beta.1</link>
-            <sparkle:version>295</sparkle:version>
-            <sparkle:shortVersionString>0.20.90-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.90-beta.1
-
-## 日报生成进度和日志
-
-- 在时光手记里手动生成日报或半日报时，可以看到当前步骤、已用时间、排队原因和原文处理进度。进度条只反映分片处理进度。
-- 进度卡显示 Agent Brain 服务版本、来源和整理规则版本。点击「生成日志」可查看各步骤的耗时和重试记录。
-
-## 复核未通过时仍可查看内容
-
-- 部分引文未通过时，保留已核对的正文，并提示遗漏情况。全部引文未通过时，可对照转写原文查看待核对草稿。
-- 最后归纳失败时，优先显示有原文依据的工作事项。没有可用事项时，可查看所选时段的转写原文。上次成功的报表仍可查看。
-- 待核对草稿仅供本次查看，不会加入正式存档或「复制回顾」的内容。
-
-## 工作概览
-
-- 修复点击或选中总结时文字可能缩成一行的问题。长总结会随窗口宽度换行并完整显示。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.90-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20077160" type="application/octet-stream" sparkle:edSignature="8JMTsI3wEcCID4egptdxmpPsLqU7WlekNS1d2V2j9aEOoI/xKLZrfhaBheGlRFRA2R0w4paOdydcnvHVMgToCw=="/>
         </item>
     </channel>
 </rss>
