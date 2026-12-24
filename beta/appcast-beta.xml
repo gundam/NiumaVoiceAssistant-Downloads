@@ -3,6 +3,28 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.92-beta.1</title>
+            <pubDate>Thu, 24 Dec 2026 13:10:48 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.92-beta.1</link>
+            <sparkle:version>297</sparkle:version>
+            <sparkle:shortVersionString>0.20.92-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.92-beta.1
+
+## 报表生成日志可以只看异常
+
+- 生成日志用红字标出异常步骤、原因和对应片段。打开「只看异常」可以集中查看引文不符、返回格式错误、复核超时等记录。入口上的数字是异常日志条数。
+- 生成时段报表和日报时，AI 可以直接选择原句编号。牛马会取回原话，独立核对事项和完成状态。单条更正格式错误时，同组其他有效更正仍能继续复核。
+- 修复生成结束后仍显示「正在保存到本机」的问题。筛选后没有可核实的正文时，不再保存空报表。上次结果和本次可核对的草稿会分开显示。
+
+安装后请重新生成此前报错的时段。已有存档不会自动改写。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.92-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20125099" type="application/octet-stream" sparkle:edSignature="rdOxwltYhkuVe2DNPAnk1D8fFSPSZABsOxd92vj6o48UWA9nVPlgFpo7DZwsVxoN/mTE4mcx+tDiRytUU++KBA=="/>
+        </item>
+        <item>
             <title>0.20.91-beta.1</title>
             <pubDate>Thu, 24 Dec 2026 10:24:19 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.91-beta.1</link>
@@ -52,31 +74,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.90-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20077160" type="application/octet-stream" sparkle:edSignature="8JMTsI3wEcCID4egptdxmpPsLqU7WlekNS1d2V2j9aEOoI/xKLZrfhaBheGlRFRA2R0w4paOdydcnvHVMgToCw=="/>
-        </item>
-        <item>
-            <title>0.20.89-beta.1</title>
-            <pubDate>Thu, 24 Dec 2026 07:06:31 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.89-beta.1</link>
-            <sparkle:version>294</sparkle:version>
-            <sparkle:shortVersionString>0.20.89-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.89-beta.1
-
-## 工作回顾更好读
-
-- 摘要用短句写清想做的事、已经完成的事和仍待确认的条件。分类回顾会参考原话，减少重复转述。
-- 话题整理、工作概览和自定义时段报告统一使用工作背景。整理时可结合已经配置的日历和项目资料，帮助识别不同时间提到的同一件事。
-- 调整工作整理和长期记忆的语音筛选，减少短促应答和远处谈话的干扰。距离判断可能有误，轻声说话也可能被漏掉。需要核对时，可在「按时间」查看保留的转写。
-
-## 工作日历和技能入口
-
-- 可从主菜单或时光手记打开工作日历，查看日程和管理更新。
-- 在「连接 AI」里可以安装牛马技能。核对资料时，牛马会从工作内容提取项目词。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.89-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20028677" type="application/octet-stream" sparkle:edSignature="Twtf61CTg/QjeFbmWrhvu70m/AhlSoipEL9/xH8t2O8AH1LKclDcSuJTrrPKYGP2mU8ojnxB8JyBzVksAc9sDQ=="/>
         </item>
     </channel>
 </rss>
