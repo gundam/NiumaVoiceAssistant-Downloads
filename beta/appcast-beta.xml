@@ -3,6 +3,24 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.96-beta.1</title>
+            <pubDate>Fri, 25 Dec 2026 08:50:13 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.96-beta.1</link>
+            <sparkle:version>301</sparkle:version>
+            <sparkle:shortVersionString>0.20.96-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.96-beta.1
+
+- 「工作日历 → 测试日历」可一次列出所有已启用服务返回的 MCP 工具，按服务返回顺序显示原名、来源和说明。
+- 「核对资料」里的工作日程、会议纪要和项目搜索共用完整工具列表，默认跳过，由你选择要使用的工具。
+- 列出工具不会执行工具。选定工具后，查询仍会检查只读权限和所需参数。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.96-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20523430" type="application/octet-stream" sparkle:edSignature="TEhpnsBYFNkYVxTTSnzxBsc/Edk4xDmfUD6h6NHdbLsohtEqLK5HyqA+vUhnMwWIMr/va2LecZhrHjKIa7HpDA=="/>
+        </item>
+        <item>
             <title>0.20.95-beta.1</title>
             <pubDate>Fri, 25 Dec 2026 08:02:09 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.95-beta.1</link>
@@ -36,31 +54,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.94-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20197889" type="application/octet-stream" sparkle:edSignature="MD28bhTOS/ubz9lrTr1eWfPeRYRH4oEzEOT/eLhnp/gTtOU2r3CY776OXki1OyBOi1oTOTIy+kpjmTeHZZw5BQ=="/>
-        </item>
-        <item>
-            <title>0.20.93-beta.1</title>
-            <pubDate>Thu, 24 Dec 2026 17:02:28 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.93-beta.1</link>
-            <sparkle:version>298</sparkle:version>
-            <sparkle:shortVersionString>0.20.93-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.93-beta.1
-
-## 选中错词，记住正确写法
-
-- 在话题总结里选中错词，点「纠正选词」，或在字幕里选中文字后右键纠正。可以从词典选择正确写法，也可以输入新词。
-- 后续听写、时光手记和会议转写会在本机应用已记住的纠错规则。历史原文保留。单字规则可能影响其他词，建议优先选择完整词语。
-
-## 分开管理和分享词典
-
-- 在词典里一次导入多份 JSON 文件。每份词典可以单独查看、启用、停用和移除，点「保存设置」后生效。移除不会删除原文件。
-- 同一错词有不同写法时，优先使用本机规则，再按导入顺序采用已启用的规则。旧版已经合并的词条保留在「我的词典」中。
-- 可以导出当前词典，也可以只导出选中的完整行。文件包含对应行的所有别名和正确写法，不含录音或转写正文。分享前请检查人名和内部用词。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.93-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20197992" type="application/octet-stream" sparkle:edSignature="qMH8/YDp9E+6pjapi6vYxy0zp0Th8Jt+oSq0p6uYxDTEcVMIM524L133YIh81T51eR57oefDVLeUBKGK5pxbBw=="/>
         </item>
     </channel>
 </rss>
