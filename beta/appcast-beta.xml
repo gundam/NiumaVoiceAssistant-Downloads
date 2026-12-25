@@ -3,6 +3,24 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.98-beta.1</title>
+            <pubDate>Fri, 25 Dec 2026 19:42:36 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.98-beta.1</link>
+            <sparkle:version>303</sparkle:version>
+            <sparkle:shortVersionString>0.20.98-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.98-beta.1
+
+- 在 VS Code 使用 Claude Code 时，如果牛马没有 macOS 辅助功能权限，「牛马输入法」和「自动判断」都会自动使用已安装的牛马直写扩展。已安装该扩展的用户无需重装或重新配对。
+- 保持选择「牛马输入法」即可。切换到其他应用时，牛马会继续使用输入法，无需手动切换。
+- 通过扩展自动写入前，牛马会再次核对 VS Code 窗口。如果已切换到其他窗口或应用，文字会留在审核框中。
+
+首次使用请先在牛马中安装 VS Code 直写扩展并重载 VS Code 窗口。适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.98-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="21373681" type="application/octet-stream" sparkle:edSignature="hVdw18HnGVxHFikXUPzMKytRhhn3AOLzGOgmTMuJSVfPXRuQN608dryvyVFvgYKfh9JjYodLmeoNGQUYs5PXBQ=="/>
+        </item>
+        <item>
             <title>0.20.97-beta.1</title>
             <pubDate>Fri, 25 Dec 2026 11:57:31 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.97-beta.1</link>
@@ -40,25 +58,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.96-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20523430" type="application/octet-stream" sparkle:edSignature="TEhpnsBYFNkYVxTTSnzxBsc/Edk4xDmfUD6h6NHdbLsohtEqLK5HyqA+vUhnMwWIMr/va2LecZhrHjKIa7HpDA=="/>
-        </item>
-        <item>
-            <title>0.20.95-beta.1</title>
-            <pubDate>Fri, 25 Dec 2026 08:02:09 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.95-beta.1</link>
-            <sparkle:version>300</sparkle:version>
-            <sparkle:shortVersionString>0.20.95-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.95-beta.1
-
-- 话题整理的近讲筛选可以自定义最短说话跨度和最长停顿，默认分别为 5 秒和 2 秒。
-- 在转写中可以直接为说话人指定已有姓名，也可以新增人物。默认只记姓名。经本人同意后，可选择把声纹加密保存在本机。
-- 「工作日历」新增「测试日历」，可查看所选服务的工具列表，核对当天日程，区分当天无日程和读取失败。测试结果不保存，也不会发给 AI。
-- 在线模型设置支持保存多套配置，分别选择模型。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.95-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20525924" type="application/octet-stream" sparkle:edSignature="A124e1sVB9QOvGl0CN+IKTGHyjzAvImRCrTMauIG1iZuKd6JXrMIEfRgILAg7AC7I4FkqJxVhA6cEKLywWBtCg=="/>
         </item>
     </channel>
 </rss>
