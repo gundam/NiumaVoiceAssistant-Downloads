@@ -3,6 +3,22 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.103-beta.1</title>
+            <pubDate>Mon, 28 Dec 2026 11:49:33 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.103-beta.1</link>
+            <sparkle:version>308</sparkle:version>
+            <sparkle:shortVersionString>0.20.103-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 工作记忆 · 话题录音原文
+
+- 打开话题时，每段录音最多预览三段发言。展开全文后仍按发言分段，收藏的话题也保持相同的阅读方式。
+- 同一段录音里，同一位说话人的连续发言在停顿不超过 3 秒时可合并显示。换人或停顿较长时另起一段，待确认身份的句子单独显示。
+- 点击「逐句操作」可逐句回听、修改人物、纠错和添加标签。合并显示保留原始转写和时间点。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.103-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22399928" type="application/octet-stream" sparkle:edSignature="xEdKRkcL08syhh7iBMhgJUbLo5dgBO5MxqL7Widd0ZuEX0ByTkQ67xHPep20dOcmpYC3X0mybp9R1jhVRp7bAw=="/>
+        </item>
+        <item>
             <title>0.20.102-beta.1</title>
             <pubDate>Mon, 28 Dec 2026 10:49:39 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.102-beta.1</link>
@@ -36,27 +52,6 @@
 - 优先匹配正在查看和刚完成说话人分离的新录音，减少等待。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.101-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22357884" type="application/octet-stream" sparkle:edSignature="qe4ae8Z7U3NcZ3A3p+30agsKfuu5Q4hQLlB5GtVU5qrytduzQxTEX91Gx+GrdUDuUUKbh558vV3Erbs0oJ3cDQ=="/>
-        </item>
-        <item>
-            <title>0.20.100-beta.1</title>
-            <pubDate>Mon, 28 Dec 2026 08:52:20 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.100-beta.1</link>
-            <sparkle:version>305</sparkle:version>
-            <sparkle:shortVersionString>0.20.100-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.100-beta.1
-
-- 从桌面小牛马右键菜单打开「设置」时，窗口会主动置前，减少需要再点一次的情况。
-- 「查看原文」默认显示最新一条听写原文。可在同一个窗口切换最近三条、对照整理稿、编辑和复制。切换时保留临时修改，选中文字可右键确认纠错。
-- 在工作记忆的话题详情里，可为整个话题或单句添加多个项目和领域标签。分配失败时保留当前编辑。话题内明确确认过的纠错也会应用到普通引号内的同词，保留原始转写。
-- 「采集合并」支持跨日期选择工作事项、预览并勾选要合并的内容，也可以撤销最近一次合并。AI 查找和标签建议需先确认，使用在线模型时会发送确认范围内的文字。
-- 切换 MCP 服务时，如有未保存的编辑会先询问是否放弃。会议记录删除确认框不再用回车触发删除。会议实时预览减少重复复制音频。
-- 保留上一版的听写提速、可选的「边说边整理」和自定义快捷键设置。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.100-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22342785" type="application/octet-stream" sparkle:edSignature="6xRyDOYz76DJ+jxGIhg02pqTgfxahLau4d2jF2yepsw6eCvD0x5dtaXiE7XuAuPkqPMHrdjbAC3jkn098Vp/BA=="/>
         </item>
     </channel>
 </rss>
