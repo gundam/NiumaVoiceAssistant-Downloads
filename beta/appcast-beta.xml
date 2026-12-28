@@ -3,6 +3,22 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.105-beta.1</title>
+            <pubDate>Tue, 29 Dec 2026 07:33:45 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.105-beta.1</link>
+            <sparkle:version>310</sparkle:version>
+            <sparkle:shortVersionString>0.20.105-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 让其他应用更快地使用牛马转写
+
+- 开启「本机语音识别 API」后，牛马会在后台准备支持预热的默认模型，减少首次转写的等待。已经接入的应用可以沿用原来的地址、密钥和模型名。
+- 使用内置 Whisper、Qwen3-ASR 或 Cohere 时，API 最多保留一个空闲识别引擎，不会仅因闲置而定时释放。重复使用同一模型时能更快开始识别，代价是空闲时仍会占用部分内存。切换模型、关闭服务或系统内存紧张时，牛马会清理 API 保留的空闲引擎。
+- 开发者可以从响应头 `X-Niuma-Model` 查看实际使用的模型，从 `Server-Timing` 查看本机转写和服务端总耗时。只想在本机转写并保留词库和纠错时，请传 `mode=enhanced`。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.105-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22481976" type="application/octet-stream" sparkle:edSignature="kcOK662W4oUYCBsG5efJiAnk3GOIU9tc1SbE5CRumVPuYB7w4j2lQ/fNsQCsyV7F5UPwhnDrg4duygEm/m1xCA=="/>
+        </item>
+        <item>
             <title>0.20.104-beta.1</title>
             <pubDate>Mon, 28 Dec 2026 15:03:11 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.104-beta.1</link>
@@ -34,21 +50,6 @@
 - 点击「逐句操作」可逐句回听、修改人物、纠错和添加标签。合并显示保留原始转写和时间点。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.103-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22399928" type="application/octet-stream" sparkle:edSignature="xEdKRkcL08syhh7iBMhgJUbLo5dgBO5MxqL7Widd0ZuEX0ByTkQ67xHPep20dOcmpYC3X0mybp9R1jhVRp7bAw=="/>
-        </item>
-        <item>
-            <title>0.20.102-beta.1</title>
-            <pubDate>Mon, 28 Dec 2026 10:49:39 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.102-beta.1</link>
-            <sparkle:version>307</sparkle:version>
-            <sparkle:shortVersionString>0.20.102-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 听写快捷键
-
-- 修复自定义听写键后，⌃⌥Space 可能显示在快捷键列表中却无法启动听写的问题。现在即使 macOS 将它列为输入法快捷键，牛马也会尝试注册，并以系统实际返回的结果为准。
-- 原有自定义听写键保持不变。若 ⌃⌥Space 注册失败，可在「自定义快捷键」中看到冲突提示。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.102-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22358196" type="application/octet-stream" sparkle:edSignature="eAy+n0oEEDIS0MmaMCq2QU0QS1adbwwAKMVrz3zRyQ5rjm+T5rzGHUInR4cUBN8GEZ2wGmDoH0Yl93c0ykHlAA=="/>
         </item>
     </channel>
 </rss>
