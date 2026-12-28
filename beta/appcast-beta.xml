@@ -3,6 +3,27 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.100-beta.1</title>
+            <pubDate>Mon, 28 Dec 2026 08:52:20 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.100-beta.1</link>
+            <sparkle:version>305</sparkle:version>
+            <sparkle:shortVersionString>0.20.100-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.100-beta.1
+
+- 从桌面小牛马右键菜单打开「设置」时，窗口会主动置前，减少需要再点一次的情况。
+- 「查看原文」默认显示最新一条听写原文。可在同一个窗口切换最近三条、对照整理稿、编辑和复制。切换时保留临时修改，选中文字可右键确认纠错。
+- 在工作记忆的话题详情里，可为整个话题或单句添加多个项目和领域标签。分配失败时保留当前编辑。话题内明确确认过的纠错也会应用到普通引号内的同词，保留原始转写。
+- 「采集合并」支持跨日期选择工作事项、预览并勾选要合并的内容，也可以撤销最近一次合并。AI 查找和标签建议需先确认，使用在线模型时会发送确认范围内的文字。
+- 切换 MCP 服务时，如有未保存的编辑会先询问是否放弃。会议记录删除确认框不再用回车触发删除。会议实时预览减少重复复制音频。
+- 保留上一版的听写提速、可选的「边说边整理」和自定义快捷键设置。
+
+适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.100-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22342785" type="application/octet-stream" sparkle:edSignature="6xRyDOYz76DJ+jxGIhg02pqTgfxahLau4d2jF2yepsw6eCvD0x5dtaXiE7XuAuPkqPMHrdjbAC3jkn098Vp/BA=="/>
+        </item>
+        <item>
             <title>0.20.99-beta.1</title>
             <pubDate>Mon, 28 Dec 2026 07:32:03 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.99-beta.1</link>
@@ -39,45 +60,6 @@
 首次使用请先在牛马中安装 VS Code 直写扩展并重载 VS Code 窗口。适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.98-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="21373681" type="application/octet-stream" sparkle:edSignature="hVdw18HnGVxHFikXUPzMKytRhhn3AOLzGOgmTMuJSVfPXRuQN608dryvyVFvgYKfh9JjYodLmeoNGQUYs5PXBQ=="/>
-        </item>
-        <item>
-            <title>0.20.97-beta.1</title>
-            <pubDate>Fri, 25 Dec 2026 11:57:31 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.97-beta.1</link>
-            <sparkle:version>302</sparkle:version>
-            <sparkle:shortVersionString>0.20.97-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.97-beta.1
-
-- 时光手记右上角新增「知识库」，可分项目维护背景，也可用 niuma-background 技能提交补充，在牛马中确认后保存。
-- 在「按话题」里选好项目、标记说话人后，可单独「重新总结」。整理时会参考已启用的项目背景和手动标记，通用背景可按次选择。
-- 字幕显示时长。点秒数可查看话题筛选结果，新转写的普通麦克风录音还会保留当时的筛选设置。缺少独立起止时间时显示「时长未知」。
-- 纯语音输入的说话人默认显示为「我」，保留已有的人物标记。
-- 确认或改标说话人时，可选择仅标记姓名，或在获得本人同意后，将当前这句话的声纹加密保存在本机。短句可合并，重复样本不重复计数，每人最多保留 100 条样本。
-- 声纹库显示可用样本和待合并句数。改标人物时会撤回本版能追溯到该句的关联样本。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.97-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20655457" type="application/octet-stream" sparkle:edSignature="Sy6aTltEEvHBAkZk9zpnl1X/mt+LJ8AUP/mMoJ+Et+B7gUy/pq7mbrMxPII/+/1hchI+2qFoeWcLcmPllApgAg=="/>
-        </item>
-        <item>
-            <title>0.20.96-beta.1</title>
-            <pubDate>Fri, 25 Dec 2026 08:50:13 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.96-beta.1</link>
-            <sparkle:version>301</sparkle:version>
-            <sparkle:shortVersionString>0.20.96-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.96-beta.1
-
-- 「工作日历 → 测试日历」可一次列出所有已启用服务返回的 MCP 工具，按服务返回顺序显示原名、来源和说明。
-- 「核对资料」里的工作日程、会议纪要和项目搜索共用完整工具列表，默认跳过，由你选择要使用的工具。
-- 列出工具不会执行工具。选定工具后，查询仍会检查只读权限和所需参数。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.96-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="20523430" type="application/octet-stream" sparkle:edSignature="TEhpnsBYFNkYVxTTSnzxBsc/Edk4xDmfUD6h6NHdbLsohtEqLK5HyqA+vUhnMwWIMr/va2LecZhrHjKIa7HpDA=="/>
         </item>
     </channel>
 </rss>
