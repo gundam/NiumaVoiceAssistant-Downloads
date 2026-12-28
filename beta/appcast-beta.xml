@@ -3,6 +3,21 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.102-beta.1</title>
+            <pubDate>Mon, 28 Dec 2026 10:49:39 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.102-beta.1</link>
+            <sparkle:version>307</sparkle:version>
+            <sparkle:shortVersionString>0.20.102-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 听写快捷键
+
+- 修复自定义听写键后，⌃⌥Space 可能显示在快捷键列表中却无法启动听写的问题。现在即使 macOS 将它列为输入法快捷键，牛马也会尝试注册，并以系统实际返回的结果为准。
+- 原有自定义听写键保持不变。若 ⌃⌥Space 注册失败，可在「自定义快捷键」中看到冲突提示。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.102-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22358196" type="application/octet-stream" sparkle:edSignature="eAy+n0oEEDIS0MmaMCq2QU0QS1adbwwAKMVrz3zRyQ5rjm+T5rzGHUInR4cUBN8GEZ2wGmDoH0Yl93c0ykHlAA=="/>
+        </item>
+        <item>
             <title>0.20.101-beta.1</title>
             <pubDate>Mon, 28 Dec 2026 10:19:56 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.101-beta.1</link>
@@ -42,26 +57,6 @@
 适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.100-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22342785" type="application/octet-stream" sparkle:edSignature="6xRyDOYz76DJ+jxGIhg02pqTgfxahLau4d2jF2yepsw6eCvD0x5dtaXiE7XuAuPkqPMHrdjbAC3jkn098Vp/BA=="/>
-        </item>
-        <item>
-            <title>0.20.99-beta.1</title>
-            <pubDate>Mon, 28 Dec 2026 07:32:03 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.99-beta.1</link>
-            <sparkle:version>304</sparkle:version>
-            <sparkle:shortVersionString>0.20.99-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# 牛马语音助手体验版 v0.20.99-beta.1
-
-- 改进普通听写的启动和流式预览，让长句更早显示在屏幕上。预览仍可修订，最终文字才会写入。
-- 新增可选的「边说边整理」。说话时先整理已经稳定的文字，减少松手后的等待。改口或最终识别有变化时，会重新核对，必要时重新整理全文。
-- 在「AI 整理提示词…」中勾选「边说边整理」并确认即可开启。需开启 AI 文字整理、流式识别预览，使用 Cohere Transcribe 2 Nano、「默认二 · 口语整理」和官方 DeepSeek Flash（默认推理设置）。
-
-「边说边整理」默认关闭。开启后，牛马会在录音结束前将稳定文字发送给 DeepSeek，可能增加用量和费用。该功能不上传录音。取消听写也无法撤回已发送的文字。可以随时取消勾选。
-
-适用于 Apple 芯片 Mac，需要 macOS 15 或更高版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.99-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22124196" type="application/octet-stream" sparkle:edSignature="kNrXPHcN8GRawSXS5V0CuRdzT4MbE+YEFZjJVChIdxhVb+5uCrgLBgkHVxPChZMwY9UGvheUm3WMmXYEO1w6AA=="/>
         </item>
     </channel>
 </rss>
