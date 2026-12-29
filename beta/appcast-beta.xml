@@ -3,6 +3,24 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.110-beta.1</title>
+            <pubDate>Wed, 30 Dec 2026 06:06:15 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.110-beta.1</link>
+            <sparkle:version>315</sparkle:version>
+            <sparkle:shortVersionString>0.20.110-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 听写时边说边整理，松手后可选等待时间
+
+- 在「AI 模型」里设置「听写润色等待时间」。默认「无限」，等待完整结果，按 Esc 可取消。也可选择 2、3、4 或 5 秒，从松手或停止录音开始计时。
+- 选择限时后，牛马会提醒模型尽量在指定时间内完整返回。到时保留已通过校验的润色片段，其余沿用识别原文。如果语音识别尚未结束，牛马会等最后一句转写完成。
+- 在「AI 整理提示词」里，可单独为听写选择已配置的 OpenAI 官方模型。其他功能继续使用原来的模型。
+- 「边说边整理」支持官方 OpenAI 和 DeepSeek Flash。使用 Cohere Nano 和「默认二 · 口语整理」，开启 AI 文字整理与流式识别预览后，可在「AI 整理提示词」中开启。
+- 开启后，牛马会在录音过程中把稳定的文字提前发给所选服务，可能增加用量和费用。此功能不发送录音，取消听写也无法撤回已发送的文字。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.110-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22515158" type="application/octet-stream" sparkle:edSignature="N3e/Ccm4jxCoh4CVXBIbSHUiv8SLc2f+2l5FsI+QLT1HFL2shM0qjArxjdhmYbsWMh3n3TsVPvfaa2YK/TxcDA=="/>
+        </item>
+        <item>
             <title>0.20.109-beta.1</title>
             <pubDate>Tue, 29 Dec 2026 22:36:40 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.109-beta.1</link>
@@ -39,26 +57,6 @@
 - 更新待办提取规则，区分明确承诺、提议和待确认事项，并复核改口、取消和已完成的内容。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.108-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22522277" type="application/octet-stream" sparkle:edSignature="J4+LO3037rXP0MoRzWr2PQFY4ZG21Lt5RAJ0QbcPA7uCT7s5bG7iOfWl+qJJ276il9X9AJ/lh5O51imNoWpoBA=="/>
-        </item>
-        <item>
-            <title>0.20.107-beta.1</title>
-            <pubDate>Tue, 29 Dec 2026 16:38:00 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.107-beta.1</link>
-            <sparkle:version>312</sparkle:version>
-            <sparkle:shortVersionString>0.20.107-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 本机语音 API 免密接入
-
-- 升级后，请在「语音识别模型…」里重新打开一次「本机语音识别 API」。地址和模型名保持不变。其他应用无需填写密钥，如果软件强制要求 API Key，可填 `local`。
-- API 仅监听本机地址。开启后，这台 Mac 上的其他程序均可调用。AI 整理默认关闭，转写保留本机词库和听写纠错。
-- 是否整理统一由牛马的「为所有本机 API 转写启用 AI 整理」控制。旧客户端传入的 `mode` 不再生效。打开后，所有 API 转写文字和 `/v1/polish` 提交的文字都会发给选定的整理服务，可能产生费用。录音留在本机。更换服务商后需重新开启。
-
-## 时光手记待办事项
-
-- 在「时光手记 → 待办事项」中，可以筛选待办、待确认和已处理的事项，勾选完成或取消勾选恢复，点击事件名回看来源。处理状态保存在本机，原报告保持不变。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.107-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22517226" type="application/octet-stream" sparkle:edSignature="UbJQCW9kgn2Eup4oLGMSZXSHazyTFs3FTXRnpNax1cN9bT9qtkYlMPN+QYa3HdktJRYzjjC6bP3cZ6ZRGZitDQ=="/>
         </item>
     </channel>
 </rss>
