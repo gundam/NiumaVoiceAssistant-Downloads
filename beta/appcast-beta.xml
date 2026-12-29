@@ -3,6 +3,27 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.108-beta.1</title>
+            <pubDate>Tue, 29 Dec 2026 18:46:27 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.108-beta.1</link>
+            <sparkle:version>313</sparkle:version>
+            <sparkle:shortVersionString>0.20.108-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 本机语音 API 默认只转写
+
+- 如果接入应用自己整理文字，沿用现有请求即可。省略 `polish` 或传 `polish=false` 都只在本机转写，并保留词库和听写纠错。
+- 如果希望牛马整理文字，请在「语音识别模型…」中勾选「允许本机应用请求文字整理」，并由接入应用在转写表单中传入 `polish=true`。未授权或整理失败时仍返回本机转写。
+- 转写成功的 JSON 只含 `text`，纯文本格式不变。已在 312 打开的权限可以沿用，单独打开权限不再自动整理每次转写。授权后本机应用可请求将文字发送到选定服务，可能产生费用。录音留在本机。
+
+## 时光手记待办
+
+- 同一来源的待办分组显示。点击来源标题查看原文，返回后恢复浏览位置。长句自动换行，勾选完成后仍可恢复。
+- 更新待办提取规则，区分明确承诺、提议和待确认事项，并复核改口、取消和已完成的内容。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.108-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22522277" type="application/octet-stream" sparkle:edSignature="J4+LO3037rXP0MoRzWr2PQFY4ZG21Lt5RAJ0QbcPA7uCT7s5bG7iOfWl+qJJ276il9X9AJ/lh5O51imNoWpoBA=="/>
+        </item>
+        <item>
             <title>0.20.107-beta.1</title>
             <pubDate>Tue, 29 Dec 2026 16:38:00 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.107-beta.1</link>
@@ -37,22 +58,6 @@
 - 牛马只在内存中保留最近 30 次调用的统计，不记录录音、正文、密钥或调用方名称。关闭 API 后仍可复制，退出牛马后清空。请在退出前复制需要分享的记录。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.106-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22495062" type="application/octet-stream" sparkle:edSignature="Bbhmz0em//T8JYThqLnv4TRo0tJWRvJKVqKpRe3PsYmgMRzQ5C04OZkR0TH5OVBY8ifY7TXQYAZVmg5U6njrDQ=="/>
-        </item>
-        <item>
-            <title>0.20.105-beta.1</title>
-            <pubDate>Tue, 29 Dec 2026 07:33:45 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.105-beta.1</link>
-            <sparkle:version>310</sparkle:version>
-            <sparkle:shortVersionString>0.20.105-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 让其他应用更快地使用牛马转写
-
-- 开启「本机语音识别 API」后，牛马会在后台准备支持预热的默认模型，减少首次转写的等待。已经接入的应用可以沿用原来的地址、密钥和模型名。
-- 使用内置 Whisper、Qwen3-ASR 或 Cohere 时，API 最多保留一个空闲识别引擎，不会仅因闲置而定时释放。重复使用同一模型时能更快开始识别，代价是空闲时仍会占用部分内存。切换模型、关闭服务或系统内存紧张时，牛马会清理 API 保留的空闲引擎。
-- 开发者可以从响应头 `X-Niuma-Model` 查看实际使用的模型，从 `Server-Timing` 查看本机转写和服务端总耗时。只想在本机转写并保留词库和纠错时，请传 `mode=enhanced`。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.105-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22481976" type="application/octet-stream" sparkle:edSignature="kcOK662W4oUYCBsG5efJiAnk3GOIU9tc1SbE5CRumVPuYB7w4j2lQ/fNsQCsyV7F5UPwhnDrg4duygEm/m1xCA=="/>
         </item>
     </channel>
 </rss>
