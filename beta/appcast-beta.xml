@@ -3,6 +3,26 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.114-beta.1</title>
+            <pubDate>Thu, 31 Dec 2026 01:12:45 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.114-beta.1</link>
+            <sparkle:version>319</sparkle:version>
+            <sparkle:shortVersionString>0.20.114-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 牛马语音助手 0.20.114-beta.1（319）
+
+修复「测试日历」只列出网关工具、需要手动选择工具的问题。
+
+1. 打开「测试日历」，选择日程服务和日期，点「读取日程」。
+2. 使用兼容网关时，在线 AI 会搜索并选择只读日历工具。读取成功后会显示「AI 网关」、工具名和日程条数。已有直连日历的服务会显示「直连」。
+3. 请用一个有会议的日期核对标题和时间，再选一个没有会议的日期对照。测试结果不保存，日程内容不会发给 AI。
+
+网关读取需要支持工具调用的在线模型。遇到问题时，请反馈显示的提示语，隐去地址、密钥和个人日程。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.114-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="23255957" type="application/octet-stream" sparkle:edSignature="X2yE+FHjo1hhvybveXMMoA7QOTChcE6SQ3gGGuncZJnUsPBMxku5LXid9A5LQfO8jM0E+bjpVYGOjeHtK4pJBg=="/>
+        </item>
+        <item>
             <title>0.20.113-beta.1</title>
             <pubDate>Thu, 31 Dec 2026 01:00:07 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.113-beta.1</link>
@@ -52,23 +72,6 @@
 - 修复经典版筛选菜单与选中后的话题标题不一致的问题。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.112-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="23183645" type="application/octet-stream" sparkle:edSignature="VIXTsslImgcJHF07ho1hK32Gn7hs7+5d0xzbIAfPcXF7dFNBYC6nc5ZAJjQ774OoKjr0WXFtK9D2v1idPbhICA=="/>
-        </item>
-        <item>
-            <title>0.20.111-beta.1</title>
-            <pubDate>Wed, 30 Dec 2026 09:54:00 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.111-beta.1</link>
-            <sparkle:version>316</sparkle:version>
-            <sparkle:shortVersionString>0.20.111-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 新版工作记忆也能看待办了
-
-- 打开「工作记忆 → 待办」，按日期、分类和处理状态筛选，或搜索事项、话题和引文。点右侧时间就能查看原文。
-- 新版和经典版共用同一份清单。在任一版勾选或取消勾选，另一版会同步更新。
-- 两版都能点「待办提示词」自定义收录标准。比如「只收录我明确答应做的事，把需要我拍板的问题列为待确认」。也可以恢复默认设置。
-- 保存后，新整理的内容会使用新规则。已有事项和勾选状态保持不变。要让旧内容也按新规则提取，请在相应时段或话题选择「重新整理」。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.111-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22633745" type="application/octet-stream" sparkle:edSignature="Vvzk/nxP7rcFx85yYUeKy6PawrasOUcd/dngNXxA23/RTvoUMiQV3WIombT1GEFJvzDfQpCU7625mGO44KuGAw=="/>
         </item>
     </channel>
 </rss>
