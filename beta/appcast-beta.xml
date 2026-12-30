@@ -3,6 +3,23 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.111-beta.1</title>
+            <pubDate>Wed, 30 Dec 2026 09:54:00 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.111-beta.1</link>
+            <sparkle:version>316</sparkle:version>
+            <sparkle:shortVersionString>0.20.111-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 新版工作记忆也能看待办了
+
+- 打开「工作记忆 → 待办」，按日期、分类和处理状态筛选，或搜索事项、话题和引文。点右侧时间就能查看原文。
+- 新版和经典版共用同一份清单。在任一版勾选或取消勾选，另一版会同步更新。
+- 两版都能点「待办提示词」自定义收录标准。比如「只收录我明确答应做的事，把需要我拍板的问题列为待确认」。也可以恢复默认设置。
+- 保存后，新整理的内容会使用新规则。已有事项和勾选状态保持不变。要让旧内容也按新规则提取，请在相应时段或话题选择「重新整理」。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.111-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22633745" type="application/octet-stream" sparkle:edSignature="Vvzk/nxP7rcFx85yYUeKy6PawrasOUcd/dngNXxA23/RTvoUMiQV3WIombT1GEFJvzDfQpCU7625mGO44KuGAw=="/>
+        </item>
+        <item>
             <title>0.20.110-beta.1</title>
             <pubDate>Wed, 30 Dec 2026 06:06:15 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.110-beta.1</link>
@@ -36,27 +53,6 @@
 - 开启 API 后，这台 Mac 上的应用都可以请求整理。直接调用 `/v1/polish` 也会请求整理。文字会发送给牛马当前选择的服务，可能产生费用。录音留在本机。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.109-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22521190" type="application/octet-stream" sparkle:edSignature="TjvECE6TsR6eAYwNcyucMRdv/ymww1x+IEvOAqau5qZi7jijsIKw9G8f9kEHBk9gNXIeCZ6sXT98VcLTfwvJCw=="/>
-        </item>
-        <item>
-            <title>0.20.108-beta.1</title>
-            <pubDate>Tue, 29 Dec 2026 18:46:27 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.108-beta.1</link>
-            <sparkle:version>313</sparkle:version>
-            <sparkle:shortVersionString>0.20.108-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 本机语音 API 默认只转写
-
-- 如果接入应用自己整理文字，沿用现有请求即可。省略 `polish` 或传 `polish=false` 都只在本机转写，并保留词库和听写纠错。
-- 如果希望牛马整理文字，请在「语音识别模型…」中勾选「允许本机应用请求文字整理」，并由接入应用在转写表单中传入 `polish=true`。未授权或整理失败时仍返回本机转写。
-- 转写成功的 JSON 只含 `text`，纯文本格式不变。已在 312 打开的权限可以沿用，单独打开权限不再自动整理每次转写。授权后本机应用可请求将文字发送到选定服务，可能产生费用。录音留在本机。
-
-## 时光手记待办
-
-- 同一来源的待办分组显示。点击来源标题查看原文，返回后恢复浏览位置。长句自动换行，勾选完成后仍可恢复。
-- 更新待办提取规则，区分明确承诺、提议和待确认事项，并复核改口、取消和已完成的内容。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.108-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22522277" type="application/octet-stream" sparkle:edSignature="J4+LO3037rXP0MoRzWr2PQFY4ZG21Lt5RAJ0QbcPA7uCT7s5bG7iOfWl+qJJ276il9X9AJ/lh5O51imNoWpoBA=="/>
         </item>
     </channel>
 </rss>
