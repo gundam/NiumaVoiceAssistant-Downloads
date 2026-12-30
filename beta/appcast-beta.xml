@@ -3,6 +3,28 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.116-beta.1</title>
+            <pubDate>Thu, 31 Dec 2026 07:48:54 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.116-beta.1</link>
+            <sparkle:version>321</sparkle:version>
+            <sparkle:shortVersionString>0.20.116-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 修复录音空间满后长时间无法恢复采集的问题
+
+- 后台区分说话人、提取声纹或等待归档时，也会检查录音容量。达到 90% 后，按原有保留规则逐段清理可安全释放的旧音频。
+- 容量不足暂停后，腾出足够空间并通过存储检查即可自动恢复采集，无需等待压缩队列清空。手动暂停仍然有效。
+- 空间紧张时，优先处理已有时间标记的短录音。声纹提取失败的原音继续保留，收藏和手动保留的录音仍受保护。
+- 如果空间都被受保护或未处理的录音占用，仍会暂停采集，避免覆盖原音。可在「时光手记 → 按天录音」查看队列。
+- 麦克风或系统声音出现积压时，延后下一轮归档和清理。增加系统声音的短时缓存，降低慢写入造成丢帧和停止采集的风险。
+
+## 日历网关
+
+- 改进在线模型通过 MCP 网关查询日历的方式，支持更灵活的检索，并在诊断中显示只读调用的各个步骤。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.116-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="23963775" type="application/octet-stream" sparkle:edSignature="IK29v7QN9ubYTyzXX1Q9Yq2sErpRi5GfkhaKekhyrZzrWC/gguRmOEWZzQGmSImygAKj6Z5oNq5hbrYIjvl8AA=="/>
+        </item>
+        <item>
             <title>0.20.115-beta.1</title>
             <pubDate>Thu, 31 Dec 2026 06:37:50 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.115-beta.1</link>
@@ -41,28 +63,6 @@
 网关读取需要支持工具调用的在线模型。遇到问题时，请反馈显示的提示语，隐去地址、密钥和个人日程。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.114-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="23255957" type="application/octet-stream" sparkle:edSignature="X2yE+FHjo1hhvybveXMMoA7QOTChcE6SQ3gGGuncZJnUsPBMxku5LXid9A5LQfO8jM0E+bjpVYGOjeHtK4pJBg=="/>
-        </item>
-        <item>
-            <title>0.20.113-beta.1</title>
-            <pubDate>Thu, 31 Dec 2026 01:00:07 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.113-beta.1</link>
-            <sparkle:version>318</sparkle:version>
-            <sparkle:shortVersionString>0.20.113-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 牛马语音助手 0.20.113-beta.1（318）
-
-- 工作概览和工作整理支持通过 MCP 网关查询日程。对于提供 tool_search 和 excute_tool 或 execute_tool 的兼容网关，支持工具调用的在线模型可以搜索并选择只读日历工具。牛马会核对服务授权和查询时段。
-- 仍可手动列出日历工具、选择日期并读取日程。已有直连日历的服务优先使用直连。
-- 整理进度窗口将每项任务的最新状态放在顶部，详细过程保留在日志里。
-
-### 建议测试
-
-在「MCP 资料」中确认已授权网关，选一个有已知会议的时段，重新生成工作概览，核对会议标题和起止时间。再选一个没有会议的时段，确认没有混入其他日期的会议。手动读取和自动整理可分别测试。
-
-网关的工具参数和返回格式可能不同。遇到问题时，请反馈使用的入口、是否能列出日历工具和脱敏后的错误提示。请勿提供密钥、网关地址或私人日程。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.113-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="23249469" type="application/octet-stream" sparkle:edSignature="9LM1HnavOHH7RWANCsTOQ+7EKFKvrwD87bH6DvXaMbXvzeFCweuBYZJ/bkWNYyjvk2TM0VDcQ5XqfNq7ZRm2Cw=="/>
         </item>
     </channel>
 </rss>
