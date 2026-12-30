@@ -3,6 +3,28 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.113-beta.1</title>
+            <pubDate>Thu, 31 Dec 2026 01:00:07 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.113-beta.1</link>
+            <sparkle:version>318</sparkle:version>
+            <sparkle:shortVersionString>0.20.113-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 牛马语音助手 0.20.113-beta.1（318）
+
+- 工作概览和工作整理支持通过 MCP 网关查询日程。对于提供 tool_search 和 excute_tool 或 execute_tool 的兼容网关，支持工具调用的在线模型可以搜索并选择只读日历工具。牛马会核对服务授权和查询时段。
+- 仍可手动列出日历工具、选择日期并读取日程。已有直连日历的服务优先使用直连。
+- 整理进度窗口将每项任务的最新状态放在顶部，详细过程保留在日志里。
+
+### 建议测试
+
+在「MCP 资料」中确认已授权网关，选一个有已知会议的时段，重新生成工作概览，核对会议标题和起止时间。再选一个没有会议的时段，确认没有混入其他日期的会议。手动读取和自动整理可分别测试。
+
+网关的工具参数和返回格式可能不同。遇到问题时，请反馈使用的入口、是否能列出日历工具和脱敏后的错误提示。请勿提供密钥、网关地址或私人日程。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.113-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="23249469" type="application/octet-stream" sparkle:edSignature="9LM1HnavOHH7RWANCsTOQ+7EKFKvrwD87bH6DvXaMbXvzeFCweuBYZJ/bkWNYyjvk2TM0VDcQ5XqfNq7ZRm2Cw=="/>
+        </item>
+        <item>
             <title>0.20.112-beta.1</title>
             <pubDate>Wed, 30 Dec 2026 23:38:06 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.112-beta.1</link>
@@ -47,24 +69,6 @@
 - 保存后，新整理的内容会使用新规则。已有事项和勾选状态保持不变。要让旧内容也按新规则提取，请在相应时段或话题选择「重新整理」。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.111-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22633745" type="application/octet-stream" sparkle:edSignature="Vvzk/nxP7rcFx85yYUeKy6PawrasOUcd/dngNXxA23/RTvoUMiQV3WIombT1GEFJvzDfQpCU7625mGO44KuGAw=="/>
-        </item>
-        <item>
-            <title>0.20.110-beta.1</title>
-            <pubDate>Wed, 30 Dec 2026 06:06:15 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.110-beta.1</link>
-            <sparkle:version>315</sparkle:version>
-            <sparkle:shortVersionString>0.20.110-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 听写时边说边整理，松手后可选等待时间
-
-- 在「AI 模型」里设置「听写润色等待时间」。默认「无限」，等待完整结果，按 Esc 可取消。也可选择 2、3、4 或 5 秒，从松手或停止录音开始计时。
-- 选择限时后，牛马会提醒模型尽量在指定时间内完整返回。到时保留已通过校验的润色片段，其余沿用识别原文。如果语音识别尚未结束，牛马会等最后一句转写完成。
-- 在「AI 整理提示词」里，可单独为听写选择已配置的 OpenAI 官方模型。其他功能继续使用原来的模型。
-- 「边说边整理」支持官方 OpenAI 和 DeepSeek Flash。使用 Cohere Nano 和「默认二 · 口语整理」，开启 AI 文字整理与流式识别预览后，可在「AI 整理提示词」中开启。
-- 开启后，牛马会在录音过程中把稳定的文字提前发给所选服务，可能增加用量和费用。此功能不发送录音，取消听写也无法撤回已发送的文字。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.110-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="22515158" type="application/octet-stream" sparkle:edSignature="N3e/Ccm4jxCoh4CVXBIbSHUiv8SLc2f+2l5FsI+QLT1HFL2shM0qjArxjdhmYbsWMh3n3TsVPvfaa2YK/TxcDA=="/>
         </item>
     </channel>
 </rss>
