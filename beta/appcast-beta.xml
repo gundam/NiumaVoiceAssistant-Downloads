@@ -3,6 +3,36 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.120-beta.1</title>
+            <pubDate>Thu, 31 Dec 2026 18:40:08 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.120-beta.1</link>
+            <sparkle:version>325</sparkle:version>
+            <sparkle:shortVersionString>0.20.120-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 工作日历能根据网关报错调整参数
+
+- 牛马会根据 MCP 网关提供的工具和参数定义，选择只读日历工具，适配嵌套字段和不同的时间格式。首次查询遇到明确的参数错误时，AI 最多修正两次。权限不足或请求重复时会停止。
+- 连接失败时，在「工作日历」里点「测试日历」，再打开「调用诊断」查看失败步骤、耗时、参数类型和重试变化。点「复制诊断」即可分享本次记录。诊断会隐藏凭据、服务地址和日程正文。
+
+## 在录音、话题和待办之间切换
+
+- 三栏工作台让你在同一窗口浏览录音、话题和待办，回到对应的原话核对上下文。还没有归入话题的录音也能找到。
+- 支持按天备份录音和朗读中文内容。追问历史记录时，可以查看回答依据的来源。
+
+## 技能与工作背景
+
+- 集中查看牛马技能，预览和复制提示词，按需安装单项、批量安装或导出。
+- 导入工作背景时可区分个人通用资料和项目资料，分别预览后再提交。
+
+## 其他改进
+
+- 整理补写时保留已通过复核的事实。同一份材料反复失败后暂停自动重试，新录音仍可继续处理，也可以手动重试。
+- 调整更新提示和文件选择窗口的弹出顺序，减少操作中断。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.120-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24664315" type="application/octet-stream" sparkle:edSignature="0/oqY7tJQhPBo8RYdkdaPij4U/iFkEdm0HZtviGJzVIA4O0SAn2NmC2lBGEXQ0fDl9FpexqY4LP634ZrAsmEAQ=="/>
+        </item>
+        <item>
             <title>0.20.119-beta.1</title>
             <pubDate>Thu, 31 Dec 2026 13:10:21 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.119-beta.1</link>
@@ -46,23 +76,6 @@
 - 听写分段识别遇到部分失败时保留已成功的内容，改进听写来源识别，减少把即时反馈误收为待办的情况。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.118-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24114294" type="application/octet-stream" sparkle:edSignature="cbSuLlkPXbF6fnqaHCNolm8o/T+5adsl4zTP6G5JBZT2HZsfF0y+1qvYhUtqPwU1YJ8JDrRTP3qYcSDeNzqUCw=="/>
-        </item>
-        <item>
-            <title>0.20.117-beta.1</title>
-            <pubDate>Thu, 31 Dec 2026 08:11:33 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.117-beta.1</link>
-            <sparkle:version>322</sparkle:version>
-            <sparkle:shortVersionString>0.20.117-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 录音、转写和整理期间，旧录音也能继续压缩
-
-- 麦克风和系统声音正在录音、其他片段正在转写或整理时，符合条件的旧录音仍会在后台处理。可以在「时光手记 → 按天录音」查看各段进度。
-- 声纹提取和压缩分开排队。声纹保存并回读成功后才压缩，提取或校验失败会保留原音并稍后重试。仍按原有规则保护收藏和手动保留的录音。
-- 录音缓冲积压、系统过热或存储异常时，后台会让出资源。压缩码率仍为 48 kbps，保留期限和容量设置不变。
-- 改进听写中的个人任务判断和委派识别，增加会议与话题之间的关联和跳转。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.117-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24044295" type="application/octet-stream" sparkle:edSignature="auI//woK9LE4p1nVWOQm3yY8fpwOBzrI9GjpfiRnU8efcy4zcW3z17eZkUpy9lfH8Y60aVJiWvW32WWAt0GDDg=="/>
         </item>
     </channel>
 </rss>
