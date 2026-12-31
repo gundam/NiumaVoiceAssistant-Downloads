@@ -3,6 +3,23 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.121-beta.1</title>
+            <pubDate>Thu, 31 Dec 2026 21:01:40 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.121-beta.1</link>
+            <sparkle:version>326</sparkle:version>
+            <sparkle:shortVersionString>0.20.121-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 时光手记录音更省空间
+
+- 麦克风和系统声音在录制时直接保存为 96 kbps AAC。单路 5 分钟录音约 3.65 MB，比原来的 19.2 MB 节省约 81%。已有录音沿用原来的归档规则。
+- 打开「按天录音」，每段下方都能看到波形。点击或拖动波形即可从指定位置回听，方便跳过安静时段。
+- 即时转写和说话人分离优先使用内存中的原始音频。重启或缓存释放后会从 AAC 读取，个别用词和分段时间可能略有变化。
+- 改进录制中断后的恢复，并在空间不足后恢复采集前为双路录音预留封装空间。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.121-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24750766" type="application/octet-stream" sparkle:edSignature="GBxuT/SJ+JSIcZHkTv2L6YhqGwK5yQLTdFu8aNMnjj1IxIv0v4gVDoF+VWK7THvNn0SmXLDcfjr+Ni7rFoXMAA=="/>
+        </item>
+        <item>
             <title>0.20.120-beta.1</title>
             <pubDate>Thu, 31 Dec 2026 18:40:08 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.120-beta.1</link>
@@ -59,23 +76,6 @@
 - 新归档采用 96 kbps AAC，继续支持旧版 48 kbps 录音回放。升级时，符合条件的已转写历史录音可以先归档，再补充声纹特征。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.119-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24400579" type="application/octet-stream" sparkle:edSignature="mc8H0elFdy+wvTTqoUA76ELtpOIl8lstGLb3r28OJRLuwnxRtQAeG+SDH/o+Dvr5Vi1yj6IwA8w7qBSvI0OlCw=="/>
-        </item>
-        <item>
-            <title>0.20.118-beta.1</title>
-            <pubDate>Thu, 31 Dec 2026 09:44:35 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.118-beta.1</link>
-            <sparkle:version>323</sparkle:version>
-            <sparkle:shortVersionString>0.20.118-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 录音归档更快，进度和失败原因看得见
-
-- 在「时光手记 → 按天录音」点「立即压缩」，就能处理所有日期中符合条件的录音。这里也能查看本批进度、节省空间、每一步的耗时和未压缩的原因。
-- 开启自动声纹后，首次区分说话人时会在本机加密保存分人结果和通过校验的声纹。归档时优先复用，旧录音按需补齐。
-- 声纹提取或校验失败会保留原音。发言与文字无法对齐时减少重复尝试，录音和转写可以继续进行。
-- 听写分段识别遇到部分失败时保留已成功的内容，改进听写来源识别，减少把即时反馈误收为待办的情况。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.118-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24114294" type="application/octet-stream" sparkle:edSignature="cbSuLlkPXbF6fnqaHCNolm8o/T+5adsl4zTP6G5JBZT2HZsfF0y+1qvYhUtqPwU1YJ8JDrRTP3qYcSDeNzqUCw=="/>
         </item>
     </channel>
 </rss>
