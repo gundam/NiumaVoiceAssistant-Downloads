@@ -3,6 +3,34 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.119-beta.1</title>
+            <pubDate>Thu, 31 Dec 2026 13:10:21 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.119-beta.1</link>
+            <sparkle:version>324</sparkle:version>
+            <sparkle:shortVersionString>0.20.119-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 说一句，记到待办
+
+在「设置 → 语音与输入 → 语音指令」中开启记事。可以选择后台监听，也可以在快捷键或悬浮球听写时使用。两个入口默认关闭，均需开启时光手记的麦克风采集。后台监听还需启用语音指令并安装 Zipformer。附近的声音也可能触发记事。
+
+- 试着说「牛马帮我记一下，明天下午测试新版」。后台记事浮窗会提示停顿时长，默认倒数 3 秒后保存。接着说话会重新计时，也可以说「记完了」或「取消记录」。
+- 快捷键和悬浮球在结束听写后保存。识别到记事口令时，内容直接进入待办，不输入到当前应用。
+- 用「第一件、第二件」分条记录。5 分钟内可说「牛马撤销记事」撤回最近一次记录的待办，手记原文保留。新旧版清单和牛马 MCP 共用勾选状态。
+
+## 待办和听写
+
+- 在线整理完成话题合并后，会复核待办的责任人和后续进展，过滤给 AI 的即时指令，尝试从原话补回遗漏的承诺。初筛和复核提示词可以分别调整。
+- 新增可选的双模型听写。可以选择主副模型，结合热词和上下文辅助纠错。副模型超时或不可用时保留主稿。
+
+## 录音与声纹
+
+- 待确认的说话人可以结合多段语音复核，识别建议不会自动写入声纹库。
+- 新归档采用 96 kbps AAC，继续支持旧版 48 kbps 录音回放。升级时，符合条件的已转写历史录音可以先归档，再补充声纹特征。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.119-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24400579" type="application/octet-stream" sparkle:edSignature="mc8H0elFdy+wvTTqoUA76ELtpOIl8lstGLb3r28OJRLuwnxRtQAeG+SDH/o+Dvr5Vi1yj6IwA8w7qBSvI0OlCw=="/>
+        </item>
+        <item>
             <title>0.20.118-beta.1</title>
             <pubDate>Thu, 31 Dec 2026 09:44:35 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.118-beta.1</link>
@@ -35,28 +63,6 @@
 - 改进听写中的个人任务判断和委派识别，增加会议与话题之间的关联和跳转。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.117-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24044295" type="application/octet-stream" sparkle:edSignature="auI//woK9LE4p1nVWOQm3yY8fpwOBzrI9GjpfiRnU8efcy4zcW3z17eZkUpy9lfH8Y60aVJiWvW32WWAt0GDDg=="/>
-        </item>
-        <item>
-            <title>0.20.116-beta.1</title>
-            <pubDate>Thu, 31 Dec 2026 07:48:54 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.116-beta.1</link>
-            <sparkle:version>321</sparkle:version>
-            <sparkle:shortVersionString>0.20.116-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 修复录音空间满后长时间无法恢复采集的问题
-
-- 后台区分说话人、提取声纹或等待归档时，也会检查录音容量。达到 90% 后，按原有保留规则逐段清理可安全释放的旧音频。
-- 容量不足暂停后，腾出足够空间并通过存储检查即可自动恢复采集，无需等待压缩队列清空。手动暂停仍然有效。
-- 空间紧张时，优先处理已有时间标记的短录音。声纹提取失败的原音继续保留，收藏和手动保留的录音仍受保护。
-- 如果空间都被受保护或未处理的录音占用，仍会暂停采集，避免覆盖原音。可在「时光手记 → 按天录音」查看队列。
-- 麦克风或系统声音出现积压时，延后下一轮归档和清理。增加系统声音的短时缓存，降低慢写入造成丢帧和停止采集的风险。
-
-## 日历网关
-
-- 改进在线模型通过 MCP 网关查询日历的方式，支持更灵活的检索，并在诊断中显示只读调用的各个步骤。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.116-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="23963775" type="application/octet-stream" sparkle:edSignature="IK29v7QN9ubYTyzXX1Q9Yq2sErpRi5GfkhaKekhyrZzrWC/gguRmOEWZzQGmSImygAKj6Z5oNq5hbrYIjvl8AA=="/>
         </item>
     </channel>
 </rss>
