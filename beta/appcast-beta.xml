@@ -3,6 +3,22 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.122-beta.1</title>
+            <pubDate>Thu, 31 Dec 2026 21:29:06 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.122-beta.1</link>
+            <sparkle:version>327</sparkle:version>
+            <sparkle:shortVersionString>0.20.122-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 工作日历 · 修复网关首次搜索中断
+
+- 自动省略未填写的可选参数和空数组，处理检索词中常见的中文标点和分隔符。
+- 如果 AI 生成的搜索参数未通过本机校验，牛马会提示具体原因，让 AI 最多修正两次。通过校验后才会向网关发起搜索。
+- 在「工作日历」中点击「测试日历」，打开「调用诊断」即可查看搜索参数类型、校验失败原因和纠错次数。未发出请求时，诊断中会标明「未请求网关」。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.122-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24648511" type="application/octet-stream" sparkle:edSignature="pP5cwGZo2FAjCY0hYYZUoNsoFuH1RFMrDqSqfdmsaqOSlhbR6BvqS3IrWxzuPDF8iantoq38oWFcwOi1RXUwDA=="/>
+        </item>
+        <item>
             <title>0.20.121-beta.1</title>
             <pubDate>Thu, 31 Dec 2026 21:01:40 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.121-beta.1</link>
@@ -48,34 +64,6 @@
 - 调整更新提示和文件选择窗口的弹出顺序，减少操作中断。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.120-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24664315" type="application/octet-stream" sparkle:edSignature="0/oqY7tJQhPBo8RYdkdaPij4U/iFkEdm0HZtviGJzVIA4O0SAn2NmC2lBGEXQ0fDl9FpexqY4LP634ZrAsmEAQ=="/>
-        </item>
-        <item>
-            <title>0.20.119-beta.1</title>
-            <pubDate>Thu, 31 Dec 2026 13:10:21 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.119-beta.1</link>
-            <sparkle:version>324</sparkle:version>
-            <sparkle:shortVersionString>0.20.119-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 说一句，记到待办
-
-在「设置 → 语音与输入 → 语音指令」中开启记事。可以选择后台监听，也可以在快捷键或悬浮球听写时使用。两个入口默认关闭，均需开启时光手记的麦克风采集。后台监听还需启用语音指令并安装 Zipformer。附近的声音也可能触发记事。
-
-- 试着说「牛马帮我记一下，明天下午测试新版」。后台记事浮窗会提示停顿时长，默认倒数 3 秒后保存。接着说话会重新计时，也可以说「记完了」或「取消记录」。
-- 快捷键和悬浮球在结束听写后保存。识别到记事口令时，内容直接进入待办，不输入到当前应用。
-- 用「第一件、第二件」分条记录。5 分钟内可说「牛马撤销记事」撤回最近一次记录的待办，手记原文保留。新旧版清单和牛马 MCP 共用勾选状态。
-
-## 待办和听写
-
-- 在线整理完成话题合并后，会复核待办的责任人和后续进展，过滤给 AI 的即时指令，尝试从原话补回遗漏的承诺。初筛和复核提示词可以分别调整。
-- 新增可选的双模型听写。可以选择主副模型，结合热词和上下文辅助纠错。副模型超时或不可用时保留主稿。
-
-## 录音与声纹
-
-- 待确认的说话人可以结合多段语音复核，识别建议不会自动写入声纹库。
-- 新归档采用 96 kbps AAC，继续支持旧版 48 kbps 录音回放。升级时，符合条件的已转写历史录音可以先归档，再补充声纹特征。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.119-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24400579" type="application/octet-stream" sparkle:edSignature="mc8H0elFdy+wvTTqoUA76ELtpOIl8lstGLb3r28OJRLuwnxRtQAeG+SDH/o+Dvr5Vi1yj6IwA8w7qBSvI0OlCw=="/>
         </item>
     </channel>
 </rss>
