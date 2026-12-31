@@ -3,6 +3,23 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.117-beta.1</title>
+            <pubDate>Thu, 31 Dec 2026 08:11:33 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.117-beta.1</link>
+            <sparkle:version>322</sparkle:version>
+            <sparkle:shortVersionString>0.20.117-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 录音、转写和整理期间，旧录音也能继续压缩
+
+- 麦克风和系统声音正在录音、其他片段正在转写或整理时，符合条件的旧录音仍会在后台处理。可以在「时光手记 → 按天录音」查看各段进度。
+- 声纹提取和压缩分开排队。声纹保存并回读成功后才压缩，提取或校验失败会保留原音并稍后重试。仍按原有规则保护收藏和手动保留的录音。
+- 录音缓冲积压、系统过热或存储异常时，后台会让出资源。压缩码率仍为 48 kbps，保留期限和容量设置不变。
+- 改进听写中的个人任务判断和委派识别，增加会议与话题之间的关联和跳转。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.117-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24044295" type="application/octet-stream" sparkle:edSignature="auI//woK9LE4p1nVWOQm3yY8fpwOBzrI9GjpfiRnU8efcy4zcW3z17eZkUpy9lfH8Y60aVJiWvW32WWAt0GDDg=="/>
+        </item>
+        <item>
             <title>0.20.116-beta.1</title>
             <pubDate>Thu, 31 Dec 2026 07:48:54 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.116-beta.1</link>
@@ -43,26 +60,6 @@
 打开「测试日历」，选择之前报错的网关和有会议的日期，点「读取日程」。确认结果显示「AI 网关」，并核对标题、时间和条数。如果仍失败，只需反馈提示文字，请勿发送网关地址、密钥或私人日程。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.115-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24024972" type="application/octet-stream" sparkle:edSignature="BtJEiA8bFjvSNxnupSf9/wdaBdiACxkRKlM1rTf86eA2HvHoYzkqjXDoVNX2ECGXHLUTOF5i5cWhtXG0wDKhAQ=="/>
-        </item>
-        <item>
-            <title>0.20.114-beta.1</title>
-            <pubDate>Thu, 31 Dec 2026 01:12:45 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.114-beta.1</link>
-            <sparkle:version>319</sparkle:version>
-            <sparkle:shortVersionString>0.20.114-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 牛马语音助手 0.20.114-beta.1（319）
-
-修复「测试日历」只列出网关工具、需要手动选择工具的问题。
-
-1. 打开「测试日历」，选择日程服务和日期，点「读取日程」。
-2. 使用兼容网关时，在线 AI 会搜索并选择只读日历工具。读取成功后会显示「AI 网关」、工具名和日程条数。已有直连日历的服务会显示「直连」。
-3. 请用一个有会议的日期核对标题和时间，再选一个没有会议的日期对照。测试结果不保存，日程内容不会发给 AI。
-
-网关读取需要支持工具调用的在线模型。遇到问题时，请反馈显示的提示语，隐去地址、密钥和个人日程。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.114-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="23255957" type="application/octet-stream" sparkle:edSignature="X2yE+FHjo1hhvybveXMMoA7QOTChcE6SQ3gGGuncZJnUsPBMxku5LXid9A5LQfO8jM0E+bjpVYGOjeHtK4pJBg=="/>
         </item>
     </channel>
 </rss>
