@@ -3,6 +3,28 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.126-beta.1</title>
+            <pubDate>Fri, 01 Jan 2027 22:52:56 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.126-beta.1</link>
+            <sparkle:version>331</sparkle:version>
+            <sparkle:shortVersionString>0.20.126-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 在「MCP 与日历」里测试和接入日历
+
+- 打开牛马菜单 → MCP 与日历，在「测试日历」选择服务。还没有服务时，点「导入 MCP」，从剪贴板或配置文件导入。连接成功后会自动返回并选中新服务。
+- 选有日程的一天，点「读取日程」查看当天安排。需要适配时，点「AI 接入日历」，核对标题和时间后确认保存。如果同一服务下有多个日历来源，先点「读取日程」选择来源。
+- 已经接入的同事可以点「导出规则」。收到文件后，选择自己的 MCP，点「导入规则」，试读并确认。共享规则不包含登录凭据和日程记录。
+- 技能安装、授权和手动适配已集中到「高级」。
+
+## 时光手记
+
+- 支持逐段导出录音，可更改导出目录、在访达中定位文件或再次导出。遇到同名文件会保留原文件。
+- 话题详情支持用同一组引文对照 Agent Brain 2.3 和 3.0 的归组、分类和状态。需要另行安装并配置两套本机程序，核对引文并授权后才运行，原稿保持不变。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.126-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="21708636" type="application/octet-stream" sparkle:edSignature="Tbp2+psebJDctpI4UeLF1MfJiNtOwmE5PXcQ6HiKYN4qYrsUEdlUsClboho100LwjB3qcSh4Iwr6cKteJDrMAw=="/>
+        </item>
+        <item>
             <title>0.20.125-beta.1</title>
             <pubDate>Fri, 01 Jan 2027 19:50:04 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.125-beta.1</link>
@@ -47,27 +69,6 @@
 - 点「一起复制」，按说话顺序合并各段，保留手动修改。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.124-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="25119364" type="application/octet-stream" sparkle:edSignature="ebBjZ0B/VSGaw/W/fOyEe6ExrNc7w7OM8XfvQUeEgOtX35GxaXTuymet+Gf3glSovppMsVjwKcKboVCQP8W6AQ=="/>
-        </item>
-        <item>
-            <title>0.20.123-beta.1</title>
-            <pubDate>Fri, 01 Jan 2027 07:48:54 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.123-beta.1</link>
-            <sparkle:version>328</sparkle:version>
-            <sparkle:shortVersionString>0.20.123-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 工作日历 · 改进 MCP 网关首次搜索
-
-- 修复 AI 重复填写可选的服务名和工具名列表，导致首次搜索在本机反复被拦截的问题。首次搜索时由网关返回可用工具，再使用返回的标识查询日历。
-- 保留必填参数检查。诊断会说明哪些可选路由字段被忽略，以及每轮重试改变了哪些字段。
-
-## 日历调用诊断 v3
-
-- 区分本机参数校验、传输尝试、HTTP 状态、匹配到的 MCP 回包和日程解析结果。
-- 显示候选工具被排除的原因，并在结尾汇总调用次数和最后阶段，方便区分查询失败和查询完成但没有可显示日程。
-- 在「工作日历」中点「测试日历」，打开「调用诊断」查看本次记录。需要反馈时，请在再次测试前点「复制诊断」。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.123-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24667221" type="application/octet-stream" sparkle:edSignature="anwf6jFCTyilUCRQ9YNWuRZ+73Vtv+ltistQluUENV5UMJQt/CqvR+tOFkPLr3EqnNHC3/RFwuuH3X7qMSurBQ=="/>
         </item>
     </channel>
 </rss>
