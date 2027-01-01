@@ -3,6 +3,29 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.124-beta.1</title>
+            <pubDate>Fri, 01 Jan 2027 12:05:41 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.124-beta.1</link>
+            <sparkle:version>329</sparkle:version>
+            <sparkle:shortVersionString>0.20.124-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 为日历、会议纪要和工作消息适配 MCP
+
+- 在「MCP 设置 → 数据源与适配」里选择服务和用途，试读一条已知记录。可以让 AI 识别只读工具、匹配参数和字段，也可以手动调整字段。
+- 遇到复杂网关时，点「借助外部 AI 适配」，复制提示词给能查看接口声明的 AI。提示词包含牛马适配 Skill 安装方法。发送前请检查服务名和字段名。把返回的 JSON 粘贴到牛马，验证并预览后再保存。
+- 保存后可换日期无 AI 复测，也可以编辑、导出规则或试用上一版。工作简报的资料授权仍需单独设置。
+- 已用模拟网关验证分页和跨日查询。实际企业网关尚待实测，请选有已知日程的一天核对数量、标题和起止时间。
+
+## 连续听写和分段复制
+
+- 上一段还在整理时，可以用快捷键继续录音。识别结束后浮窗收起，后台整理可从菜单取消。
+- 无法直接输入时，复制框保留最近三次听写，最新一段置顶。每段可以单独编辑和复制，已复制的段落会显示标记。
+- 点「一起复制」，按说话顺序合并各段，保留手动修改。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.124-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="25119364" type="application/octet-stream" sparkle:edSignature="ebBjZ0B/VSGaw/W/fOyEe6ExrNc7w7OM8XfvQUeEgOtX35GxaXTuymet+Gf3glSovppMsVjwKcKboVCQP8W6AQ=="/>
+        </item>
+        <item>
             <title>0.20.123-beta.1</title>
             <pubDate>Fri, 01 Jan 2027 07:48:54 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.123-beta.1</link>
@@ -38,23 +61,6 @@
 - 在「工作日历」中点击「测试日历」，打开「调用诊断」即可查看搜索参数类型、校验失败原因和纠错次数。未发出请求时，诊断中会标明「未请求网关」。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.122-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24648511" type="application/octet-stream" sparkle:edSignature="pP5cwGZo2FAjCY0hYYZUoNsoFuH1RFMrDqSqfdmsaqOSlhbR6BvqS3IrWxzuPDF8iantoq38oWFcwOi1RXUwDA=="/>
-        </item>
-        <item>
-            <title>0.20.121-beta.1</title>
-            <pubDate>Thu, 31 Dec 2026 21:01:40 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.121-beta.1</link>
-            <sparkle:version>326</sparkle:version>
-            <sparkle:shortVersionString>0.20.121-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 时光手记录音更省空间
-
-- 麦克风和系统声音在录制时直接保存为 96 kbps AAC。单路 5 分钟录音约 3.65 MB，比原来的 19.2 MB 节省约 81%。已有录音沿用原来的归档规则。
-- 打开「按天录音」，每段下方都能看到波形。点击或拖动波形即可从指定位置回听，方便跳过安静时段。
-- 即时转写和说话人分离优先使用内存中的原始音频。重启或缓存释放后会从 AAC 读取，个别用词和分段时间可能略有变化。
-- 改进录制中断后的恢复，并在空间不足后恢复采集前为双路录音预留封装空间。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.121-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24750766" type="application/octet-stream" sparkle:edSignature="GBxuT/SJ+JSIcZHkTv2L6YhqGwK5yQLTdFu8aNMnjj1IxIv0v4gVDoF+VWK7THvNn0SmXLDcfjr+Ni7rFoXMAA=="/>
         </item>
     </channel>
 </rss>
