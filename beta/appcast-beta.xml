@@ -3,6 +3,29 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.125-beta.1</title>
+            <pubDate>Fri, 01 Jan 2027 19:50:04 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.125-beta.1</link>
+            <sparkle:version>330</sparkle:version>
+            <sparkle:shortVersionString>0.20.125-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 一次适配，同事也能复用
+
+- 在「工作日历 → 数据源与适配」选择已核对的规则，点「导出已验证规则」。用外部 AI 适配时，也可以在确认窗勾选「保存后导出共享规则」。
+- 同事点「导入共享规则」，选择自己的 MCP 服务，试读并确认保存。共享文件包含工具名、字段映射和必要的日期参数，不带服务地址、登录凭据或业务记录。分享前请检查自定义字段名。
+- 升级后，在「MCP 与技能」更新「适配外部 MCP」技能，并让 AI 客户端重新连接牛马 MCP。直接告诉 AI「帮我接入网关日历，试读后让我确认」。AI 可自行提交和修正规则，无需手动传递 JSON。来源授权和记录预览在牛马中完成。
+- 支持日历、会议纪要和工作群消息。遇到失败可查看脱敏诊断。已用两种真实网关和合成日历验证跨网关分享、分页和换日读取。企业网关的工具声明和权限各有差异，建议先选有已知日程的日期核对。
+
+## 日常使用
+
+- 减少查看配置和切换模型时的钥匙串弹窗。凭据访问受阻时，可从菜单栏按需授权。
+- 连续听写按相邻停启间隔分组，间隔超过三秒就另起一组，减少误复制上一段的情况。
+- 增加工作资料示例，改善话题整理对已授权背景和原句的使用。长期记忆增加需单独授权的 Agent Brain 3.0 试用入口，试用程序需另行配置。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.125-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="21571529" type="application/octet-stream" sparkle:edSignature="HQqVDNBmxrVlPc02A6HPLic4gCju7CfV6X2TatFQ+MWi5J4Tm67KDpP+36uxF/F/CYT4Md+/b7/qYZVfL/A7Dg=="/>
+        </item>
+        <item>
             <title>0.20.124-beta.1</title>
             <pubDate>Fri, 01 Jan 2027 12:05:41 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.124-beta.1</link>
@@ -45,22 +68,6 @@
 - 在「工作日历」中点「测试日历」，打开「调用诊断」查看本次记录。需要反馈时，请在再次测试前点「复制诊断」。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.123-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24667221" type="application/octet-stream" sparkle:edSignature="anwf6jFCTyilUCRQ9YNWuRZ+73Vtv+ltistQluUENV5UMJQt/CqvR+tOFkPLr3EqnNHC3/RFwuuH3X7qMSurBQ=="/>
-        </item>
-        <item>
-            <title>0.20.122-beta.1</title>
-            <pubDate>Thu, 31 Dec 2026 21:29:06 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.122-beta.1</link>
-            <sparkle:version>327</sparkle:version>
-            <sparkle:shortVersionString>0.20.122-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 工作日历 · 修复网关首次搜索中断
-
-- 自动省略未填写的可选参数和空数组，处理检索词中常见的中文标点和分隔符。
-- 如果 AI 生成的搜索参数未通过本机校验，牛马会提示具体原因，让 AI 最多修正两次。通过校验后才会向网关发起搜索。
-- 在「工作日历」中点击「测试日历」，打开「调用诊断」即可查看搜索参数类型、校验失败原因和纠错次数。未发出请求时，诊断中会标明「未请求网关」。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.122-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="24648511" type="application/octet-stream" sparkle:edSignature="pP5cwGZo2FAjCY0hYYZUoNsoFuH1RFMrDqSqfdmsaqOSlhbR6BvqS3IrWxzuPDF8iantoq38oWFcwOi1RXUwDA=="/>
         </item>
     </channel>
 </rss>
