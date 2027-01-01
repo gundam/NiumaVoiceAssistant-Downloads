@@ -3,6 +3,28 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.127-beta.1</title>
+            <pubDate>Fri, 01 Jan 2027 23:27:19 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.127-beta.1</link>
+            <sparkle:version>332</sparkle:version>
+            <sparkle:shortVersionString>0.20.127-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 用自己的 AI 接入工作日历
+
+1. 打开牛马菜单 → MCP 与日历，选择服务和日期。没有服务时先点「导入 MCP」。
+2. 直接点「用自己的 AI 接入」，无需先测试。首次使用时展开连接选项，选择 Codex 或 Claude Code，点「连接并安装」，重新打开 AI 客户端。
+3. 点「复制接入请求」，在自己的 AI 对话里粘贴并发送。回到牛马授权，核对日程标题和时间后确认保存。
+
+外部 AI 通过牛马 MCP 提交适配规则、查看诊断并修正问题，无需手动传递 JSON。日历试读不再调用牛马内置模型。已有同事分享的规则时，可直接选择「导入规则」，用自己的服务试读后确认。
+
+## 可选的话题随机分组
+
+「设置 → 整理与模型 → 话题随机 A/B」默认关闭，需另行配置两套本机 Agent Brain 程序。开启后，每个话题固定使用一个分析引擎，替代上一版的双引擎并排对照。目录和详情显示总结实际采用的分析版本。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.127-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="21712782" type="application/octet-stream" sparkle:edSignature="b0M8hcnNYduhzW4AqvMzAVSVRgmSEeFsd2sZJAo6u6wbfgWEGxeXM9RdrZxfGy9G1fcN85B32n0kxq//LvtdCg=="/>
+        </item>
+        <item>
             <title>0.20.126-beta.1</title>
             <pubDate>Fri, 01 Jan 2027 22:52:56 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.126-beta.1</link>
@@ -46,29 +68,6 @@
 - 增加工作资料示例，改善话题整理对已授权背景和原句的使用。长期记忆增加需单独授权的 Agent Brain 3.0 试用入口，试用程序需另行配置。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.125-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="21571529" type="application/octet-stream" sparkle:edSignature="HQqVDNBmxrVlPc02A6HPLic4gCju7CfV6X2TatFQ+MWi5J4Tm67KDpP+36uxF/F/CYT4Md+/b7/qYZVfL/A7Dg=="/>
-        </item>
-        <item>
-            <title>0.20.124-beta.1</title>
-            <pubDate>Fri, 01 Jan 2027 12:05:41 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.124-beta.1</link>
-            <sparkle:version>329</sparkle:version>
-            <sparkle:shortVersionString>0.20.124-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 为日历、会议纪要和工作消息适配 MCP
-
-- 在「MCP 设置 → 数据源与适配」里选择服务和用途，试读一条已知记录。可以让 AI 识别只读工具、匹配参数和字段，也可以手动调整字段。
-- 遇到复杂网关时，点「借助外部 AI 适配」，复制提示词给能查看接口声明的 AI。提示词包含牛马适配 Skill 安装方法。发送前请检查服务名和字段名。把返回的 JSON 粘贴到牛马，验证并预览后再保存。
-- 保存后可换日期无 AI 复测，也可以编辑、导出规则或试用上一版。工作简报的资料授权仍需单独设置。
-- 已用模拟网关验证分页和跨日查询。实际企业网关尚待实测，请选有已知日程的一天核对数量、标题和起止时间。
-
-## 连续听写和分段复制
-
-- 上一段还在整理时，可以用快捷键继续录音。识别结束后浮窗收起，后台整理可从菜单取消。
-- 无法直接输入时，复制框保留最近三次听写，最新一段置顶。每段可以单独编辑和复制，已复制的段落会显示标记。
-- 点「一起复制」，按说话顺序合并各段，保留手动修改。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.124-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="25119364" type="application/octet-stream" sparkle:edSignature="ebBjZ0B/VSGaw/W/fOyEe6ExrNc7w7OM8XfvQUeEgOtX35GxaXTuymet+Gf3glSovppMsVjwKcKboVCQP8W6AQ=="/>
         </item>
     </channel>
 </rss>
