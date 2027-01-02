@@ -3,6 +3,26 @@
     <channel>
         <title>Ghostty Voice</title>
         <item>
+            <title>0.20.130-beta.1</title>
+            <pubDate>Sat, 02 Jan 2027 17:57:41 +0800</pubDate>
+            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.130-beta.1</link>
+            <sparkle:version>335</sparkle:version>
+            <sparkle:shortVersionString>0.20.130-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[## 从「MCP、日历与技能」开始
+
+- 第一次用日历时，在「测试日历」里粘贴 MCP 配置或选择文件。核对来源后，点「接入并试读」查看当天日程。也可以选「仅接入」，稍后再读。
+- 遇到需要适配的网关，在同一页选 Codex 或 Claude Code。牛马会检查 MCP 和适配技能，可以一键补齐并复制请求。在 AI 新对话中粘贴发送，按提示授权，再回牛马核对结果。已有同事分享的规则也可直接导入。
+- 「牛马技能」支持搜索，安装或更新单个技能时可以一起复制引导语。切换 MCP 时会取消尚未完成的旧登录。
+
+## 听写整理失败提醒
+
+- 整理失败的段落会标红并有简短语音提醒。录音时不会插播，超时与主动取消会分别提示。
+]]></description>
+            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.130-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="21768277" type="application/octet-stream" sparkle:edSignature="Ko59uq2dHpxlPSvbTXtQbKxN0NkdhJD6jXLypNIMSFqrRe4VowTBWya2vJ8J8hsicXs6w1+SHx7rkHFgYrOyBg=="/>
+        </item>
+        <item>
             <title>0.20.129-beta.1</title>
             <pubDate>Sat, 02 Jan 2027 07:36:31 +0800</pubDate>
             <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.129-beta.1</link>
@@ -42,28 +62,6 @@
 试调时，AI 可以看到工具参数和返回字段的结构，日程正文留在牛马。保存后，牛马可以独立读取其他日期的日历。
 ]]></description>
             <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.128-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="21739514" type="application/octet-stream" sparkle:edSignature="A66MbswMR2ogPkrzfsMvDEA7m5Es3oCrGMqdwLYfot4woTLnovC2QKyZGL1Fq+RdhtrVniAA2ym0jT/X2M+eCg=="/>
-        </item>
-        <item>
-            <title>0.20.127-beta.1</title>
-            <pubDate>Fri, 01 Jan 2027 23:27:19 +0800</pubDate>
-            <link>https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/tag/v0.20.127-beta.1</link>
-            <sparkle:version>332</sparkle:version>
-            <sparkle:shortVersionString>0.20.127-beta.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## 用自己的 AI 接入工作日历
-
-1. 打开牛马菜单 → MCP 与日历，选择服务和日期。没有服务时先点「导入 MCP」。
-2. 直接点「用自己的 AI 接入」，无需先测试。首次使用时展开连接选项，选择 Codex 或 Claude Code，点「连接并安装」，重新打开 AI 客户端。
-3. 点「复制接入请求」，在自己的 AI 对话里粘贴并发送。回到牛马授权，核对日程标题和时间后确认保存。
-
-外部 AI 通过牛马 MCP 提交适配规则、查看诊断并修正问题，无需手动传递 JSON。日历试读不再调用牛马内置模型。已有同事分享的规则时，可直接选择「导入规则」，用自己的服务试读后确认。
-
-## 可选的话题随机分组
-
-「设置 → 整理与模型 → 话题随机 A/B」默认关闭，需另行配置两套本机 Agent Brain 程序。开启后，每个话题固定使用一个分析引擎，替代上一版的双引擎并排对照。目录和详情显示总结实际采用的分析版本。
-]]></description>
-            <enclosure url="https://github.com/gundam/NiumaVoiceAssistant-Downloads/releases/download/v0.20.127-beta.1/NiumaVoiceAssistant-beta-macos.zip" length="21712782" type="application/octet-stream" sparkle:edSignature="b0M8hcnNYduhzW4AqvMzAVSVRgmSEeFsd2sZJAo6u6wbfgWEGxeXM9RdrZxfGy9G1fcN85B32n0kxq//LvtdCg=="/>
         </item>
     </channel>
 </rss>
